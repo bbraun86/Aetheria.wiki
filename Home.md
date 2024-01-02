@@ -10,7 +10,9 @@ Aetheria is a realm brimming with wonders and perils alike. From the rugged Spin
 
 ### Continents
 
-Aetheria is divided into three main continents - Volaria, Arandor, and Solantia. Each continent offers unique ecosystems, cultures, and secrets waiting to be unearthed. Volaria is known for its ancient ruins and breathtaking mountain ranges, while Arandor is shrouded in ancient forests and mysterious creatures. Solantia, with its vast deserts and bustling trading hubs, is a land of opportunity and adventure.
+Aetheria is divided into three main continents - Volaria, Arandor, and Solantia. Each continent offers unique ecosystems, cultures, and secrets waiting to be unearthed. 
+
+[Volaria](https://github.com/bbraun86/Aetheria/wiki/Volaria) is known for its ancient ruins and breathtaking mountain ranges, while Arandor is shrouded in ancient forests and mysterious creatures. Solantia, with its vast deserts and bustling trading hubs, is a land of opportunity and adventure.
 
 ### Geographical Marvels
 
