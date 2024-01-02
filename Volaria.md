@@ -1,20 +1,3 @@
-# Table of Contents
-
-1. [Geographic Features](#geographic-features)
-2. [Settlements](#settlements)
-    - [The Created Lands](#the-created-lands)
-    - [Everhaven Port](#everhaven-port)
-    - [Whispering Glade](#whispering-glade)
-    - [Trolglen](#trolglen)
-    - [Lightspire](#lightspire)
-    - [Last Haven](#last-haven)
-3. [Organizations and Races](#organizations-and-races)
-    - [The Created](#the-created)
-    - [The Society of the Blind Eye](#the-society-of-the-blind-eye)
-4. [History of Volaria](#history-of-volaria)
-
----
-
 # Geographic Features
 
 ## Volaria
