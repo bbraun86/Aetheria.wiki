@@ -1,7 +1,7 @@
 # Geographic Features
 
 ## Volaria
-
+![](https://github.com/bbraun86/Aetheria/blob/main/Volaria.jpg)
 Volaria is a diverse land with various ecosystems. The Spinecrest Mountains dominate the northern landscape, cascading along the coast like a spine. In the south, the region boasts temperate plains and fertile lands nourished by glacial lakes fed by mountain streams.
 
 ## Settlements
