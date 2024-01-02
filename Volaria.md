@@ -1,6 +1,6 @@
 ## Table of Contents
 1. [Geographic Features](#geographic-features)
-![](https://inkarnate.com/m/9gnGyp-volaria/)
+
 2. [Settlements](#settlements)
     - [The Created Lands](#the-created-lands)
     - [Everhaven Port](#everhaven-port)
@@ -13,7 +13,7 @@
 4. [History](#history)
 
 ## Geographic Features
-
+![](https://inkarnate.com/m/9gnGyp-volaria/)
 Volaria is a diverse land with various ecosystems. The Spinecrest Mountains dominate the northern landscape, cascading along the coast like a spine. In the south, the region boasts temperate plains and fertile lands nourished by glacial lakes fed by mountain streams.
 
 ## Settlements
