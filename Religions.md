@@ -83,3 +83,48 @@ Renewal, Fire, Nature
 Followers of Solluna revere the purifying essence of the radiant ember, honoring its ability to renew life and cleanse impurities. They dedicate themselves to maintaining the equilibrium of nature's cycles and to eradicating the disruptive presence of the undead.
 
 ***
+# The Arbiter of the Hunt, Keeper of the Score (LE)
+
+The Arbiter of the Hunt stands as the keeper of scores, a deity revered by followers who believe their worth is measured by the conquest and subdual of beings. Adhering to a stringent code governing their hunts, devotees consider hunting animals not for mere sport but to utilize every aspect of the hunted creature fully. Many also pursue sentient beings for bounties, holding trophies as testaments to their conquests.
+
+## Tenets
+
+- **Adherence to the Hunt:** Embrace a strict code dictating the ethics and purpose of each hunt.
+  
+- **Utilization of Resources:** Honor the hunted by using all parts and aspects fully.
+  
+- **Accumulation of Score:** Followers believe their worth is tied to the score, measured by successful hunts.
+  
+- **Punishment for Deviance:** Deviation from the code results in the forfeiture of accumulated scores.
+
+## Alignment
+
+Lawful Evil
+
+## Devotee Benefits
+
+- **Divine Font:** Ability to channel harm or heal divine power.
+  
+- **Divine Skill:** Mastery in the understanding and navigation of religious and righteous societies.
+  
+## Symbol and Representation
+
+* Appearance: The Arbiter of the Hunt is often depicted as a male elf ranger, garbed in furs and adorned with trophies symbolizing conquests. In one hand, the deity holds Scorkeeper, a composite longbow representing prowess in the hunt, while in the other hand, a ledger signifies the meticulous recording of scores and adherence to the code.
+
+* Symbol: The symbol of The Arbiter of the Hunt is an intricate design featuring crossed arrows over a ledger, embodying the duality of the hunt and meticulous record-keeping.
+* Favored Weapon: Bows - Represented by the Scorekeeper, a composite longbow etched with runes and tallies representing it's deadly accuracy.
+## Worshipers
+
+The Arbiter of the Hunt is not only revered by hunters but also finds worship among those who keep records, librarians, archivists, and bureaucrats. These individuals value the deity's principles of keeping meticulous records and abiding by codes in their administrative pursuits.
+
+## Domains
+
+Hunting, Order, Conquest
+
+## Divine Spells
+
+- **1st Level:** Tracking Shot
+  
+- **4th Level:** Trophy Hunter
+  
+- **7th Level:** Subjugation Strike
