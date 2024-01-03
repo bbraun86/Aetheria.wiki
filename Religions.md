@@ -22,7 +22,7 @@ LG, LN, LE
 * Appearance: The Light is depicted as a radiant figure emanating an ethereal glow, draped in resplendent robes embodying pure luminescence. The deity's visage is often obscured by a radiant halo, symbolizing the brilliance and absolute purity of the Light's presence.
 
 * Symbol: The symbol of the Light is a radiant flame enclosed within an intricate, symmetrical design resembling rays of light extending outward. Followers commonly display this emblem on banners, shields, and vestments as a representation of the Light's illuminating guidance and unwavering order.
-* Favored Weapon: Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
+* Favored Weapon: Sword - Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
 
 ## Domains
 
@@ -66,7 +66,7 @@ N, NG, NE
 
 * Symbol: The symbol of Solluna consists of a radiant sun with gentle flames curling around it, evoking the essence of renewal and purifying flames. Worshippers often wear pendants or amulets adorned with this emblem to invoke Solluna's blessings.
 
-* Favored Weapon: Represented by the Emberstaff, a subtle yet powerful symbol signifying Solluna's radiant warmth and the transformative essence of the ember.
+* Favored Weapon: Staff - Represented by the Emberstaff, a subtle yet powerful symbol signifying Solluna's radiant warmth and the transformative essence of the ember.
 
 ## Domains
 
@@ -87,6 +87,8 @@ Followers of Solluna revere the purifying essence of the radiant ember, honoring
 
 The Arbiter of the Hunt stands as the keeper of scores, a deity revered by followers who believe their worth is measured by the conquest and subdual of beings. Adhering to a stringent code governing their hunts, devotees consider hunting animals not for mere sport but to utilize every aspect of the hunted creature fully. Many also pursue sentient beings for bounties, holding trophies as testaments to their conquests.
 
+The Arbiter of the Hunt is not only revered by hunters but also finds worship among those who keep records, librarians, archivists, and bureaucrats. These individuals value the deity's principles of keeping meticulous records and abiding by codes in their administrative pursuits.
+
 ## Tenets
 
 - **Adherence to the Hunt:** Embrace a strict code dictating the ethics and purpose of each hunt.
@@ -97,9 +99,9 @@ The Arbiter of the Hunt stands as the keeper of scores, a deity revered by follo
   
 - **Punishment for Deviance:** Deviation from the code results in the forfeiture of accumulated scores.
 
-## Alignment
+## Follower Alignments
 
-Lawful Evil
+Any
 
 ## Devotee Benefits
 
@@ -113,9 +115,6 @@ Lawful Evil
 
 * Symbol: The symbol of The Arbiter of the Hunt is an intricate design featuring crossed arrows over a ledger, embodying the duality of the hunt and meticulous record-keeping.
 * Favored Weapon: Bows - Represented by the Scorekeeper, a composite longbow etched with runes and tallies representing it's deadly accuracy.
-## Worshipers
-
-The Arbiter of the Hunt is not only revered by hunters but also finds worship among those who keep records, librarians, archivists, and bureaucrats. These individuals value the deity's principles of keeping meticulous records and abiding by codes in their administrative pursuits.
 
 ## Domains
 
