@@ -19,8 +19,10 @@ LG, LN, LE
 - **Divine Skill:** Mastery in the understanding and navigation of religious and righteous societies.
   
 ## Symbol and Representation
+* Appearance: The Light is depicted as a radiant figure emanating an ethereal glow, draped in resplendent robes embodying pure luminescence. The deity's visage is often obscured by a radiant halo, symbolizing the brilliance and absolute purity of the Light's presence.
 
-Favored Weapon: Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
+* Symbol: The symbol of the Light is a radiant flame enclosed within an intricate, symmetrical design resembling rays of light extending outward. Followers commonly display this emblem on banners, shields, and vestments as a representation of the Light's illuminating guidance and unwavering order.
+* Favored Weapon: Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
 
 ## Domains
 
@@ -35,5 +37,49 @@ Truth, Order, Purity
 - **7th Level:** Celestial Purge
 
 Adherents to The Light find solace in the pursuit of truth, adherence to order, and the embrace of purity, channeling their beliefs into actions that strive to illuminate darkness and guide the lost towards righteousness.
+
+***
+# Solluna, The Radiant Ember (TN)
+
+Solluna, the embodiment of the sun's radiant power, represents the delicate balance of renewal, nature's eternal rhythms, and the purifying essence of fire. As a true neutral deity, Solluna cherishes the equilibrium of life and death, abhorring the unnatural existence of the undead as a disruption to the harmonious order.
+
+## Tenets
+
+- **Ember of Renewal:** Embrace the transformative power of the ember, symbolizing both the gentle warmth of renewal and the cleansing flames of regeneration.
+  
+- **Harmonious Cycles:** Respect the natural balance and the cyclical patterns of life, honoring the perpetual flow of birth, growth, decay, and rebirth.
+  
+- **Revulsion towards the Undead:** Abhor the existence of the undead as abominations, seeking to restore the natural order by eradicating their unnatural presence.
+
+## Follower Alignments
+
+N, NG, NE
+
+## Devotee Benefits
+
+- **Divine Font:** Channel divine power infused with the essence of the radiant ember.
+  
+- **Divine Skill:** Proficiency in communing with nature and understanding the intricate rhythms of life.
+
+## Symbol and Representation
+* Appearance: Solluna often appears as a serene figure, radiating a gentle, warm glow reminiscent of the sun's comforting embrace. The deity is often depicted as a dryad adorned in robes adorned with intricate patterns resembling vibrant flames, carrying an Emberstaff adorned with swirling symbols representing the cycle of life and the transformative power of fire.
+
+* Symbol: The symbol of Solluna consists of a radiant sun with gentle flames curling around it, evoking the essence of renewal and purifying flames. Worshippers often wear pendants or amulets adorned with this emblem to invoke Solluna's blessings.
+
+* Favored Weapon: Represented by the Emberstaff, a subtle yet powerful symbol signifying Solluna's radiant warmth and the transformative essence of the ember.
+
+## Domains
+
+Renewal, Fire, Nature
+
+## Divine Spells
+
+- **1st Level:** Ember's Blessing
+  
+- **4th Level:** Reviving Blaze
+  
+- **7th Level:** Solar Rebirth
+
+Followers of Solluna revere the purifying essence of the radiant ember, honoring its ability to renew life and cleanse impurities. They dedicate themselves to maintaining the equilibrium of nature's cycles and to eradicating the disruptive presence of the undead.
 
 ***
