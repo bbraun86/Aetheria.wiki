@@ -10,10 +10,11 @@ Lord Aldric Ironheart stands tall, his formidable stature imposing in any settin
 
 * Eyes: Aldric's eyes, a piercing shade of steely blue, mirror the unwavering resolve and intensity of his beliefs. They hold a hint of fervor, ablaze with the zeal of a true believer.
 
-### Hair: His hair, a deep chestnut hue, often falls neatly in a disciplined manner, framing his angular face. Some streaks of grey at the temples hint at the weight of responsibility he carries.
+* ### Hair: His hair, a deep chestnut hue, often falls neatly in a disciplined manner, framing his angular face. Some streaks of grey at the temples hint at the weight of responsibility he carries.
 
 * Expression: Though his countenance exudes an air of authority and nobility, there's a sternness in his expression, a furrowed brow that betrays the gravity of his convictions.
 
 * Attire: Clad in finely wrought armor, adorned with symbols of The Light, Aldric carries himself with the regality befitting his station. His garments, though practical for battle, bear embellishments signifying his religious affiliation.
 
 * Presence: His demeanor exudes confidence and an unwavering certainty in his beliefs, leaving little doubt about the strength of his resolve.
+***
