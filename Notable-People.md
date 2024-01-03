@@ -1,5 +1,5 @@
 # Lord Aldric Ironheart
-Lord Aldric Ironheart, the noble Paladin and leader of Lightspire, epitomizes valor and compassion. His dedication to justice is unwavering, yet an overzealous nature and ingrained prejudice color his beliefs. It  is rumored that Aldric harbors a biased view, perceiving non-humans.
+Lord Aldric Ironheart, the noble Paladin and leader of Lightspire, epitomizes valor and compassion. His dedication to justice is unwavering, yet an overzealous nature and ingrained prejudice color his beliefs. It is rumored that Aldric harbors a biased view of non-humans although all people can be redeemed.
 
 His zealous fervor in upholding human supremacy within Lightspire often leads to strained relations with non-human or mixed-race inhabitants. Despite his virtues, his bigotry casts a shadow on his otherwise noble pursuits.
 
