@@ -1,4 +1,4 @@
-# Hecter the Well Endowed, Tiefling Bard
+## Hecter the Well Endowed, Tiefling Bard
 
 #### Background and Appearance
 Hecter hails from a lineage intertwined with succubus blood, granting him a captivating allure. With deep crimson skin, a charming smile, and striking violet eyes, he carries an enigmatic presence that often draws people in. Despite his alluring appearance, Hecter stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
