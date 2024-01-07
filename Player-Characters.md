@@ -1,51 +1,51 @@
-# Hector the well Endowed 
+### Character: Hecter the Well Endowed
 
-- **Ancestry:** Tiefling (Succubus Bloodline)
-## Ability Scores
+#### Background and Appearance
+Hecter hails from a lineage intertwined with succubus blood, granting him a captivating allure. With deep, a charming smile, and striking violet eyes, he carries an enigmatic presence that often draws people in. Despite his alluring appearance, Hecter stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
+
+#### Backstory
+Born into a society that often ostracized tieflings for their fiendish heritage, Hecter endured a childhood marked by isolation and ridicule. However, he discovered solace in his music, using it as an outlet to express his emotions and connect with others. Hecter's natural charisma, combined with the charm inherited from his succubus bloodline, gave him an edge in navigating through the biased world around him.
+
+As he matured, Hecter embarked on a journey to explore the world, driven by a desire to prove that his fiendish lineage didn't define his destiny. Along the way, he honed his bardic skills, using his captivating performances to earn coin, sway opinions, and build relationships. Despite the challenges he faced, Hecter remained determined to reshape the perception of tieflings in society and embrace his identity as an individual with immense potential.
+
+#### Ability Scores
 - **Strength:** 10 (+0)
 - **Dexterity:** 14 (+2)
 - **Constitution:** 12 (+1)
 - **Intelligence:** 12 (+1)
 - **Wisdom:** 10 (+0)
 - **Charisma:** 18 (+4)
-## Ancestry traits
-  - **Hit Points:** 8
-  - **Size:** Medium
-  - **Speed:** 25 feet
-  - **Ability Boosts:**
-    - [Intelligence](https://pf2.d20pfsrd.com/rules/skills/#Intelligence)
-    - [Charisma](https://pf2.d20pfsrd.com/rules/skills/#Charisma)
-    - Free
-  - **Ability Flaw:** [Constitution](https://pf2.d20pfsrd.com/rules/skills/#Constitution)
-  - **Languages:** Common, Daemonic, plus additional languages equal to your [Intelligence](https://pf2.d20pfsrd.com/rules/skills/#Intelligence) modifier (if positive) from choices like Abyssal, Celestial, Daemonic, Draconic, Infernal, and others prevalent in your region.
-  - **Traits:**
-    - Tiefling (Humanoid)
-    - [Darkvision](https://pf2.d20pfsrd.com/rules/bestiary/#Darkvision): Can see in darkness and dim light just as well as in bright light, but vision in darkness is in black and white.
-    - **Racial Ability - Fiendish Shifting:**
-      - **Ability:** Fiendish Shifting
-      - **Usage:** Once per day
-      - **Effect:** The tiefling can alter a single physical characteristic for a limited duration, echoing the subtle manipulations of their succubus heritage. This alteration is cosmetic and doesn't grant any mechanical advantage or combat benefits.
-        - Examples: Altering eye or hair color, temporary texture or hue change in skin, adjusting minor facial features, growing or retracting small non-functional fiendish-like aspects briefly.
-      - This transformation emphasizes the tiefling's connection to their succubus ancestry, allowing subtle appearance changes within cosmetic boundaries without significant mechanical advantages in gameplay.
 
-- **Class:** Bard
-  - **Hit Points:** 8
-  - **Key Ability:** Charisma
-  - **Proficiencies:** Trained in light armor, trained in simple weapons plus the longsword, rapier, sap, shortbow, and shortsword. Trained in bard class DC, spell attacks, Perception, and Fortitude and Will saves.
-  - **Skills:** Trained in Occultism, trained in any additional skills based on your background.
+#### Skills
+- **Diplomacy:** +8
+- **Deception:** +6
+- **Performance:** +8
+- **Society:** +5
+- [Other skills you'd like to add]
 
-- **Background:** [Choose a background and add appropriate skills]
+#### Feats
+- **Fascinating Performance:** Captivate and mesmerize audiences with performances. Your performances enthrall those who watch or listen, potentially distracting them from other activities or luring them closer to hear your music or words.
 
-- **Starting Gear:** [As per Bard starting equipment]
-
-- **Feat:** [Choose a 1st level Bard feat]
-
-- ## Spells
+#### Spells
 **Cantrips:** 
-- **Daze:** Briefly stun a target, leaving them unable to think clearly.
-- **Message:** Whispered conversation at a distance.
+- **Daze**
+- **Message**
 
 **Level 1 Spells:** 
-- **Charm:** Charm a creature and make it see you as a friend.
-- **Summon Animal:** Call forth a small animal to aid you.
-- **Tanglefoot:** Entangle a foe's feet in sticky goo, slowing them down.
+- **Charm**
+- **Summon Animal**
+- **Tanglefoot**
+
+#### Attacks
+- **Melee Attack:** [Name of Melee Attack] - [Attack Roll]
+- **Ranged Attack:** [Name of Ranged Attack] - [Attack Roll]
+- **Other Attacks:** [Any Other Attacks] - [Attack Roll]
+
+#### Gear
+- **Fine Clothes**
+- **Diplomat's Badge**
+- **Personal Journal**
+- **Lute or Musical Instrument**
+- [Other gear, weapons, and armor]
+
+
