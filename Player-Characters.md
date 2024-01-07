@@ -1,6 +1,14 @@
 # Hector the well Endowed 
 
 - **Ancestry:** Tiefling (Succubus Bloodline)
+## Ability Scores
+- **Strength:** 10 (+0)
+- **Dexterity:** 14 (+2)
+- **Constitution:** 12 (+1)
+- **Intelligence:** 12 (+1)
+- **Wisdom:** 10 (+0)
+- **Charisma:** 18 (+4)
+## Ancestry traits
   - **Hit Points:** 8
   - **Size:** Medium
   - **Speed:** 25 feet
