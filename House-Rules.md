@@ -94,3 +94,60 @@ The Created are constructs originally designed as mindless automatons but gained
     - **Unnatural Presence:** Animals start with a worse attitude, and the Created have a -4 penalty on charisma-based checks to affect creatures of the animal type.
   - **Heritage Feat: Soul Essence**
     - Gain a connection to a deeper consciousness, granting a +1 racial bonus to Diplomacy checks.
+
+- **Level 1 Ancestry Feats:** 
+	- **Resilient Construction**
+	  - **Description:** The Created's construct nature grants them additional resilience. They gain a +1 circumstance bonus to saving throws against disease, poison, and effects causing exhaustion or fatigue.
+
+	- **Efficient Design**
+	  - **Description:**  Due to their streamlined construction, The Created require less rest. They can perform tasks for an additional hour before needing a full night's rest.
+
+	- **Integrated Adaptation**
+	  - **Description:**  The Created's construct nature allows them to adapt to their surroundings. They gain a +2 circumstance bonus to Perception checks made to sense vibrations, allowing them to perceive their environment despite lacking senses like sight or hearing.
+	
+	- **Armored Construction**
+	  - **Description:**  The Created reinforces their form, gaining an additional +2 natural armor bonus to their Armor Class. 
+
+	- **Enhanced Construction**
+	  - **Description:**  The Created's construct body grants them increased durability. They gain 2 additional Hit Points at 1st level and 1 additional Hit Point at each additional level.
+
+	- **Durable Joints**
+	  - **Description:** The Created improves their joint mechanisms, gaining a +1 circumstance bonus to Acrobatics checks made to escape grapples or resist attempts to trip or shove them.
+	
+- **Level 5 Ancestry Feats:** 
+
+	- **Improved Resilience**
+	  - **Description:**  The circumstance bonus to saving throws against disease, poison, and effects causing exhaustion or fatigue increases to +2. 
+	
+	- **Reinforced Framework**
+	  - **Description:**  The Created reinforces their form, gaining an additional +4 natural armor bonus to their Armor Class and Resistances physical 2 (except adamantine)
+	
+- **Level 9 Ancestry Feats:** 
+
+	- **Adaptive Adaptation**
+	  - **Description:**  The circumstance bonus to Perception checks for sensing vibrations increases to +4.
+
+	- **Fortified Construction**
+	 - **Description:** The Created's bonus to Hit Points increases to 4 additional Hit Points at 1st level and 2 additional Hit Points at each additional level.
+
+- **Level 13 Ancestry Feats:** 
+
+	- **Masterful Design**
+	  - **Description:**  The Created reinforces their form, gaining an additional +6 natural armor bonus to their Armor Class and Resistances physical 5 (except adamantine)
+
+	- **Ultimate Resilience**
+	  - **Description:** The circumstance bonus to saving throws against disease, poison, and effects causing exhaustion or fatigue increases to +3.
+
+
+- **Level 13 Ancestry Feats:** 
+
+	- **Titanic Resilience**
+	  - **Description:**  The circumstance bonus to saving throws against disease, poison, and effects causing exhaustion or fatigue increases to +4.
+
+	- **Unyielding Construction**
+	  - **Description:**  The Created gains a permanent +2 circumstance bonus to their AC. This bonus stacks with any other bonuses. Additionally they gain  Resistances physical 10 (except adamantine)
+
+
+
+
+
