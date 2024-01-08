@@ -65,10 +65,11 @@ Hector hails from a lineage intertwined with succubus blood, granting him a capt
 | Ref    | +6    | +3 Dex  | +3 T   |      |
 | Will   | +5    | +0 Wis  | +5 E   |      |
 
-
 | AC               | Total   | Stat    | Prof  | Item    |
 |------------------|---------|---------|-------|---------|
 | Studded Leather  | 18      | +3      | +3    |  +2     |
+
+## Attacks
 
 | **Melee Attack**  | Total   |  Ability   | Prof   |  Item   |  Damage    |
 |-------------------|---------|------------|--------|---------|------------|
@@ -81,6 +82,7 @@ Hector hails from a lineage intertwined with succubus blood, granting him a capt
 | **Crossbow**      | +6       | +3         | +3 T   |         |  1d8+1 p   |    120   |
 
 ## Skils
+
 | Skill             | Total   |  Ability   | Prof   |  Item   |  Armor check   |
 |-------------------|---------|------------|--------|---------|----------------|
 |  Acrobatics       |  +5     |  +3 Dex    | +3 T   |         |  -1            | 
