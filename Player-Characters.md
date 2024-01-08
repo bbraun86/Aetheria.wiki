@@ -2,7 +2,7 @@
 
 ## Background and Appearance
 
-Hector hails from a lineage intertwined with succubus blood, granting him a captivating allure. With a charming smile and striking violet eyes, they carry an enigmatic presence that often draws people in. Because of their alluring appearance, Hector stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
+Hector hails from a lineage intertwined with succubus blood, granting them a captivating allure. With a charming smile and striking violet eyes, they carry an enigmatic presence that often draws people in. Because of their alluring appearance, Hector stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
 
 ## Backstory
 
