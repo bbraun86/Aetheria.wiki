@@ -3,7 +3,6 @@
 [Pathfinder 2.0](pf2.d20pfsrd.com)
 
 ***
-
 ## Tiefling Succubus Bloodline
 
 The Succubus bloodline is a lineage woven with traces of the seductive and beguiling powers often associated with the fiendish succubi. Tieflings born from this bloodline carry a subtle allure and charm inherited from their infernal ancestors. These descendants possess a knack for subtle manipulation and the ability to subtly shift their appearance, echoing the mystique of their succubus lineage. This heritage infuses them with a captivating aura, allowing them to wield their charm to influence those around them.
@@ -22,14 +21,53 @@ The Succubus bloodline is a lineage woven with traces of the seductive and begui
 - **Traits:**
   - Tiefling (Humanoid)
   - [Darkvision](https://pf2.d20pfsrd.com/rules/bestiary/#Darkvision): Can see in darkness and dim light just as well as in bright light, but vision in darkness is in black and white.
-  - **Racial Ability - Fiendish Shifting:**
-    - **Ability:** Fiendish Shifting
+  - **Racial Special Ability - Fiendish Shifting:**
     - **Usage:** Once per day
-    - **Effect:** The tiefling can alter a single physical characteristic for a limited duration, echoing the subtle manipulations of their succubus heritage. This alteration is cosmetic and doesn't grant any mechanical advantage or combat benefits.
-      - Examples: Altering eye or hair color, temporary texture or hue change in skin, adjusting minor facial features, growing or retracting small non-functional fiendish-like aspects briefly.
+    - **Effect:** The tiefling can alter a single physical characteristic, echoing the subtle manipulations of their succubus heritage. This alteration is cosmetic and doesn't grant any mechanical advantage or combat benefits.
+      - Examples: Altering eye or hair color, texture or hue change in skin, adjusting minor facial features, growing or retracting small non-functional aspects briefly.
     - This transformation emphasizes the tiefling's connection to their succubus ancestry, allowing subtle appearance changes within cosmetic boundaries without significant mechanical advantages in gameplay.
-- **1st Level Ancestry Feat:** Succubus Heritage
-  - Grants specific abilities or features tied to charm, allure, or subtle manipulation.
+
+- **Level 1 Ancestry Feats:** 
+	- **Entrancing Charm**
+	  - **Description:** The tiefling character gains a touch of the succubus's heritage, granting them specific abilities or features tied to charm, allure, or subtle manipulation. This heritage feat provides a +2 bonus on Deception or Diplomacy checks.
+	
+	- **Alluring Presence**
+	  - **Description:** The tiefling exudes an enchanting aura inherited from their succubus lineage, granting them a +2 bonus on Charisma-based skill checks when interacting with creatures attracted to their charm.
+	
+	- **Seductive Gaze**
+	  - **Description:** This heritage feat allows the tiefling to employ a mesmerizing gaze reminiscent of a succubus. Once per day, they can attempt a Charisma-based Intimidation or Diplomacy check with a +2 circumstance bonus against a single target within 30 feet. Success renders the target fascinated for one round.
+	
+	- **Enthralling Performance**
+	  - **Description:** Harnessing the succubus charm, the tiefling's performances become captivating spectacles. Their Perform skill gains a +2 circumstance bonus to captivate and enthrall audiences.
+	
+	- **Charm Mastery**
+	  - **Description:** The tiefling has honed their innate charm to a masterful level. They gain a +2 bonus on saving throws against charm and enchantment effects, reflecting their resistance to similar magical manipulations.
+	
+	- **Succubus' Guile**
+	  - **Description:** This heritage feat enhances the tiefling's deceptive nature. They gain a +2 bonus on Deception checks made to lie or mislead others, reflecting their innate talent for manipulation and guile.
+
+- **Level 5 Ancestry Feats:** 
+	
+	- **Mesmeric Presence**
+	  - **Description:** The tiefling's alluring aura becomes even more potent, allowing them to charm those around them effortlessly. Once per day, they can attempt a Charisma-based Diplomacy or Deception check to charm a single target within 30 feet with a +4 circumstance bonus. Success renders the target fascinated for one round.
+	
+	- **Succubus' Embrace**
+	  - **Description:** By embracing their succubus heritage, the tiefling gains a deeper understanding of charm and manipulation. They can cast the Charm spell once per day as an innate arcane spell, using their Charisma modifier as the spellcasting ability.
+	
+	- **Captivating Performance**
+	  - **Description:** The tiefling's performances become truly mesmerizing, captivating even the most stoic audiences. When using the Perform skill to perform, they can captivate all those who can hear or see them within a 30-foot emanation. Creatures affected by this performance are fascinated for a duration equal to the performance's length and for 1 round afterward.
+	
+- **Level 9 Ancestry Feats:**
+	- **Alluring Aura**
+	  - **Description:** The tiefling's presence exudes an even more potent allure, captivating those around them. They gain a continuous aura with a 10-foot emanation, functioning similarly to a fascinate effect. Creatures within the aura must succeed on a Will save (DC based on the tiefling's Charisma) or be fascinated while within the area.
+
+- **Level 13 Ancestry Feats:**
+	- **Succubus' Dominion**
+	  - **Description:** The tiefling attains an almost supernatural command over charm and allure. Once per day, they can cast Dominate as an innate arcane spell, with a spellcasting ability modifier equal to Charisma, targeting a single creature within 30 feet.
+	
+- **Level 17 Ancestry Feats:**
+	- **Succubus Form**
+         - **Description:** Effect: The tiefling transforms into a more fiendish appearance, gaining temporary wings, a fiendish aura, and enhanced abilities. The transformation lasts for a short duration. 1/day
 
 ## The Created
 
