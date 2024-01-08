@@ -1,49 +1,172 @@
-# Hecter the Well Endowed, Tiefling Bard
+# Hector the Well Endowed, Tiefling Bard
 
 ## Background and Appearance
-Hecter hails from a lineage intertwined with succubus blood, granting him a captivating allure. With deep crimson skin, a charming smile, and striking violet eyes, he carries an enigmatic presence that often draws people in. Despite his alluring appearance, Hecter stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
+
+Hector hails from a lineage intertwined with succubus blood, granting him a captivating allure. With a charming smile and striking violet eyes, they carry an enigmatic presence that often draws people in. Because of their alluring appearance, Hector stands tall with confidence, exuding a charismatic aura that commands attention wherever he goes.
 
 ## Backstory
-Born into a society that often ostracized tieflings for their fiendish heritage, Hecter endured a childhood marked by isolation and ridicule. However, he discovered solace in his music, using it as an outlet to express his emotions and connect with others. Hecter's natural charisma, combined with the charm inherited from his succubus bloodline, gave him an edge in navigating through the biased world around him.
 
-As he matured, Hecter embarked on a journey to explore the world, driven by a desire to prove that his fiendish lineage didn't define his destiny. Along the way, he honed his bardic skills, using his captivating performances to earn coin, sway opinions, and build relationships. Despite the challenges he faced, Hecter remained determined to reshape the perception of tieflings in society and embrace his identity as an individual with immense potential.
+### Ancestry: Tiefling (succubus born)
+- **Hit Points:** 8
+- **Size:** Medium
+- **Speed:** 25 feet
+- **Ability boosts:** Dex, Cha, Int
+- **Ability Flaws:** Con 
+- Racial Special Ability - Fiendish Shifting:
+  - **Usage:** Once per day
+  - **Effect:** The Tiefling can alter a single physical characteristic, echoing the subtle manipulations of their succubus heritage. This alteration is cosmetic and doesn't grant any mechanical advantage or combat benefits. Examples include altering eye or hair color, texture or hue change in skin, adjusting minor facial features, growing or retracting small non-functional aspects briefly.
 
+### Background: ENTERTAINER (Dancer)
+- **Ability boosts:** Cha, Dex
+- **Skills:** Trained in Performance and Theater Lore
+- **Feat:** Fascinating Performance
+- **Languages:** Common, Demonic, Elven
+
+### Class: Bard
+- **Ability boosts:** Cha
+- **Muse (Polymath)**
+  - Your muse is a jack of all trades, flitting between skills and pursuits. If it’s a creature, it might be an eclectic creature like a fey; if a deity, it might be Desna or Calistria. As a bard with a polymath muse, you are interested in a wide array of topics but rarely dedicated to any one, and you rarely make up your mind—you want to try everything. You gain the Versatile Performance feat and add unseen servant to your spell repertoire.
+- **Composition Spells:**
+  - **Inspire Courage Composition Cantrip 1**
+    - Cast [reaction] somatic or verbal
+    - Trigger: You or an ally within 60 feet rolls a saving throw against an auditory or visual effect.
+    - Area: 60-foot emanation
+    - Duration: 1 round
+    - Description: You inspire your allies with words or tunes of encouragement. You and all allies in the area gain a +1 status bonus to attack rolls, damage rolls, and saves against fear effects.
+  - **Counter Performance - Composition Spell Focus 1**
+    - Cast [one-action] verbal
+    - Area: 60-foot emanation
+    - Duration: 1 round
+    - Description: Your performance protects you and your allies. Roll a Performance check for a type you know: an auditory performance if the trigger was auditory, or a visual one for a visual trigger. You and allies in the area can use the better result between your Performance check and the saving throw.
 ## Ability Scores
-- **Strength:** 10 (+0)
-- **Dexterity:** 14 (+2)
-- **Constitution:** 12 (+1)
-- **Intelligence:** 12 (+1)
-- **Wisdom:** 10 (+0)
-- **Charisma:** 18 (+4)
 
-## Skills
-- **Diplomacy:** +8
-- **Deception:** +6
-- **Performance:** +8
-- **Society:** +5
-- [Other skills you'd like to add]
+| Ability       | Score     | Modifier |
+|---------------|-----------|----------|
+| Strength      | 12        | +1       |
+| Dexterity     | 16        | +3       |
+| Constitution  | 10        | +0       |
+| Intelligence  | 12        | +1       |
+| Wisdom        | 10        | +0       |
+| Charisma      | 18        | +4       |
+
+## Stats
+| Stat          | Total     | 
+|---------------|-----------|
+| Hp            | 16        |
+| Perception    | +5        |
+| Class DC      | +7        |
+
+
+
+## Defenses 
+| Save   | Total | Stat    | Prof   | Item |
+|--------|-------|---------|--------|------|
+| Fort   | +3    | +0 Con  | +3 T   |      |
+| Ref    | +6    | +3 Dex  | +3 T   |      |
+| Will   | +5    | +0 Wis  | +5 E   |      |
+
+
+| AC               | Total   | Stat    | Prof  | Item    |
+|------------------|---------|---------|-------|---------|
+| Studded Leather  | 18      | +3      | +3    |  +2     |
+
+| **Melee Attack**  | Total   |  Ability   | Prof   |  Item   |  Damage    |
+|-------------------|---------|------------|--------|---------|------------|
+| **Whip**          | +6      | +3         | +3 T   |         |  1d4+1 s   |
+| **Battle Axe**    | +4      | +0         | +3 T   |         |  1d8+1 s   |
+|-------------------|---------|------------|--------|---------|------------|
+
+| **Ranged Attack** | Total    |  Ability   | Prof   |  Item   |  Damage    |  Range   | 
+|-------------------|----------|------------|--------|---------|------------|----------|
+| **Crossbow**      | +6       | +3         | +3 T   |         |  1d8+1 p   |    120   |
+
+## Skils
+| Skill             | Total   |  Ability   | Prof   |  Item   |  Armor check   |
+|-------------------|---------|------------|--------|---------|----------------|
+|  Acrobatics       |  +5     |  +3 Dex    | +3 T   |         |  -1            | 
+|  Athletics        |  +2     |  +3 Dex    | +0 U   |         |  -1            | 
+|  Crafting         |  +2     |  +1 Int    | +0 U   |         |  n/a           |
+|  Deception        |  +7     |  +4 Cha    | +3 T   |         |  n/a           |
+|  Diplomacy        |  +7     |  +4 Cha    | +3 T   |         |  n/a           |
+|  Intimidate       |  +4     |  +4 Cha    | +0 U   |         |  n/a           |
+|  Lore: Sexuality  |  +4     |  +1 Int    | +3 T   |         |  n/a           |
+|  Lore: Theater    |  +4     |  +1 Int    | +3 T   |         |  n/a           |
+|  Medicine         |  +0     |  +0 Wis    | +0 U   |         |  n/a           |
+|  Nature           |  +0     |  +0 Wis    | +0 U   |         |  n/a           |
+|  Occultism        |  +4     |  +1 Int    | +3 T   |         |  n/a           |
+|  Perception       |  +5     |  +0 Wis    | +5 E   |         |  n/a           |
+|  Performance      |  +9     |  +4 Cha    | +5 E   |         |  n/a           |
+|  Religion         |  +0     |  +0 Wis    | +0 U   |         |  n/a           |
+|  Stealth          |  +2     |  +3 Dex    | +0 U   |         |  -1            |
+|  Survival         |  +0     |  +0 Wis    | +0 U   |         |  n/a           |
+|  Thievery         |  +2     |  +3 Dex    | +0 U   |         |  -1            | 
+
 
 ## Feats
-- **Fascinating Performance:** Captivate and mesmerize audiences with performances. Your performances enthrall those who watch or listen, potentially distracting them from other activities or luring them closer to hear your music or words.
+- **Background Feat:** 
+	- **Fascinating Performance:** 
+	When you Perform, compare your result to the Will DC of one observer. If you succeed, the target is fascinated by you for 1 round. If the observer is in a situation that demands immediate attention, such as combat, you must critically succeed to fascinate it and the Perform action gains the incapacitation trait. You must choose which creature you’re trying to fascinate before you roll your check, and the target is then temporarily immune for 1 hour. If you’re an expert in Performance, you can fascinate up to four observers; if you’re a master, you can fascinate up to 10 observers; and if you’re legendary, you can fascinate any number of observers at the same time.
+ 
+- **Heritage Feat:** 
+	- **Seductive Gaze:** This heritage feat allows the Tiefling to employ a mesmerizing gaze reminiscent of a succubus. Once per day, they can attempt a Charisma-based Intimidation or Diplomacy check with a +2 circumstance bonus against a single target within 30 feet. Success renders the target fascinated for one round.
+-**Muse (Polymath) Feat**
+	- **Versatile Performance:** You can rely on the grandeur of your performances rather than ordinary social skills. You can use Performance instead of Diplomacy to Make an Impression and instead of Intimidation to Demoralize. You can also use an acting Performance instead of Deception to Impersonate. You can use your proficiency rank in Performance to meet the requirements of skill feats that require a particular rank in Deception, Diplomacy, or Intimidation.
 
 ## Spells
-**Cantrips:** 
-- **Daze**
+
+### Cantrips
+- **Shield**
 - **Message**
+- **Dancing lights**
+- **Ghost Sound**
+- **Telekinetic Projectile**
 
-**Level 1 Spells:** 
+### Level 1 Spells (5 spell slots): 
 - **Charm**
-- **Summon Animal**
+- **Color Spray**
 - **Tanglefoot**
+- **Unseen Servant**
 
-## Attacks
-- **Melee Attack:** [Name of Melee Attack] - [Attack Roll]
-- **Ranged Attack:** [Name of Ranged Attack] - [Attack Roll]
-- **Other Attacks:** [Any Other Attacks] - [Attack Roll]
 
 ## Gear
-- **Fine Clothes**
-- **Diplomat's Badge**
-- **Personal Journal**
-- **Lute or Musical Instrument**
-- [Other gear, weapons, and armor]
+
+-Fine Clothes
+- Personal Journal
+- Lute
+- studded leather armor
+- Whip
+- Battle Axe
+- 30 bolts 
+- 1 backpack 
+- 1 bedroll 
+- 2 belt pouches 
+- 10 pieces of chalk 
+- flint and steel 
+- 50 feet of rope 
+- 2 weeks’ rations 
+- 1 soap
+- 5 torches
+- 1 Waterskin
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
