@@ -144,32 +144,32 @@ Hunting, Order, Conquest
 
 # Erosia, the Eternal Embrace
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Erosia.jpg)
-**Description:**
+## Description:
 Erosia is an ageless deity, embodying the timeless forces of love, sexuality, and the cycle of life and death. Neither distinctly male nor female, they exude an ethereal beauty that transcends mortal understanding. With a compassionate heart and enigmatic presence, Erosia holds dominion over the deepest desires and passions of mortals. In one hand, Erosia wields a scythe symbolizing death and the cycle of life, while in the other, they hold a blooming branch representing new beginnings and growth.
 
-**Myths and Legends:** 
+## Myths and Legends: 
 - **Creation Myth:** In the beginning, Erosia danced across the void, weaving the threads of love and desire into the fabric of existence. From their touch, life sprang forth, flourishing in the embrace of their eternal love.
 - **The Lovers' Tragedy:** A timeless tale of star-crossed lovers whose passion defied the boundaries of mortality, ultimately leading to their tragic demise. Erosia's tears mingled with their blood, immortalizing their love for eternity.
 - **The Dance of Death:** Erosia's scythe cuts through the veil between worlds, guiding souls on their journey from life to death. Yet, in the final embrace of death, there is also the promise of rebirth and renewal.
 
-**Tenets:**
+## Tenets:
 1. Embrace Love: Cultivate compassion, empathy, and understanding in all relationships.
 2. Honor Desire: Embrace the passions that drive you and celebrate the beauty of love and sexuality.
 3. Acceptance of Life and Death: Embrace the cycle of life and death, recognizing that every ending is also a new beginning.
 
-**Follower Alignments:** 
+## Follower Alignments: 
 - Chaotic Good
 - Neutral Good
 - Chaotic Neutral
 - Lawful Neutral
 - True Neutral
 
-**Devotee Benefits:** 
+## Devotee Benefits: 
 - Enhanced Charisma
 - Advantage on Charisma-based skill checks related to love, relationships, and persuasion
 - Access to divine spells related to love, fertility, and life/death
 
-**Symbols, Representations, and Artifacts:**
+## Symbols, Representations, and Artifacts:
 - **Symbol:** A heart intertwined with vines or flames, symbolizing the eternal flame of desire.
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Erosia%20symbol.jpg)
 - **Favored Weapon:** Scythe - Represented by the Heart Reaper, a scythe crafted from ethereal energies, adorned with symbols of love and passion, embodying the deity's connection to both creation and the cycle of life and death.
@@ -179,7 +179,7 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
   - The Veil of Eternity: A shimmering veil said to veil the boundary between life and death, allowing mortals to glimpse the mysteries of the afterlife.
   - The Eternal Flame: A perpetual flame that burns in Erosia's temples, symbolizing the eternal nature of love and desire.
 
-**Domains:** 
+## Domains: 
 1. Love
 2. Sexuality
 3. Fertility
