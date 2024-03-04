@@ -4,6 +4,9 @@
 
 The embodiment of purity, truth, and order, The Light shines as a guiding beacon for those seeking enlightenment and righteousness. Believed to be the source of all divine power, The Light preaches the supremacy of a singular, ultimate force governing the cosmos, considering other gods as mere facets or reflections of its brilliance.
 
+# Description 
+The Light is depicted as a radiant figure emanating an ethereal glow, draped in resplendent robes embodying pure luminescence. The deity's visage is often obscured by a radiant halo, symbolizing the brilliance and absolute purity of the Light's presence.
+
 ## Tenets
 
 - **Edicts:** Uphold purity of intent and action, seek truth in all endeavors, maintain order and harmony, embrace righteousness over individuality.
@@ -20,14 +23,13 @@ LG, LN, LE
   
 - **Divine Skill:** Mastery in the understanding and navigation of religious and righteous societies.
   
-## Symbol and Representation
-* Appearance: The Light is depicted as a radiant figure emanating an ethereal glow, draped in resplendent robes embodying pure luminescence. The deity's visage is often obscured by a radiant halo, symbolizing the brilliance and absolute purity of the Light's presence.
+## Symbols, Representations, and Artifacts
 
-* Symbol: The symbol of the Light is a radiant flame enclosed within an intricate, symmetrical design resembling rays of light extending outward. Followers commonly display this emblem on banners, shields, and vestments as a representation of the Light's illuminating guidance and unwavering order.
+- Symbol: The symbol of the Light is a radiant flame enclosed within an intricate, symmetrical design resembling rays of light extending outward. Followers commonly display this emblem on banners, shields, and vestments as a representation of the Light's illuminating guidance and unwavering order.
 
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/The%20light%20Symbol.jpg)
 
-* Favored Weapon: Sword - Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
+- Favored Weapon: Sword - Symbolized by the radiant sword, a representation of The Light's divine authority and judgment.
 
 ## Domains
 
@@ -100,6 +102,9 @@ The Arbiter of the Hunt stands as the keeper of scores, a deity revered by follo
 
 The Arbiter of the Hunt is not only revered by hunters but also finds worship among those who keep records, librarians, archivists, and bureaucrats. These individuals value the deity's principles of keeping meticulous records and abiding by codes in their administrative pursuits.
 
+## Description 
+The Arbiter of the Hunt is often depicted as a male elf ranger, garbed in furs and adorned with trophies symbolizing conquests. In one hand, the deity holds Scorkeeper, a composite longbow representing prowess in the hunt, while in the other hand, a ledger signifies the meticulous recording of scores and adherence to the code.
+
 ## Tenets
 
 - **Adherence to the Hunt:** Embrace a strict code dictating the ethics and purpose of each hunt.
@@ -120,9 +125,7 @@ Any
   
 - **Divine Skill:** Mastery in the understanding and navigation of religious and righteous societies.
   
-## Symbol and Representation
-
-* Appearance: The Arbiter of the Hunt is often depicted as a male elf ranger, garbed in furs and adorned with trophies symbolizing conquests. In one hand, the deity holds Scorkeeper, a composite longbow representing prowess in the hunt, while in the other hand, a ledger signifies the meticulous recording of scores and adherence to the code.
+## Symbols, Representations, and Artifacts:
 
 * Symbol: The symbol of The Arbiter of the Hunt is an intricate design featuring crossed arrows over a ledger, embodying the duality of the hunt and meticulous record-keeping.
 
@@ -131,8 +134,9 @@ Any
 * Favored Weapon: Bows - Represented by the Scorekeeper, a composite longbow etched with runes and tallies representing it's deadly accuracy.
 
 ## Domains
-
-Hunting, Order, Conquest
+- Hunting
+- Order
+- Conquest
 
 ## Divine Spells
 
@@ -282,3 +286,39 @@ Devotees of Lunos gain insights into the art of persuasion, illusion, and econom
 - **1st Level:** Illusory Distraction
 - **4th Level:** Coin Mirage
 - **7th Level:** Shadowy Bargain
+
+# Aquamara, the Tideforged
+
+## Description
+Aquamara is the divine embodiment of the sea and craftsmanship, revered by sailors, shipbuilders, and artisans alike. Their form is often depicted as a towering figure, with a muscular physique adorned with swirling tattoos reminiscent of crashing waves. In one hand, they wield a mighty trident, symbolizing their dominion over the seas and storms. In the other hand, they hold a hammer, representing their mastery of craftsmanship and invention.
+
+## Myths and Legends
+According to legend, Aquamara emerged from the depths of the ocean during a great tempest, forging their own trident from the essence of the raging storm. As they rose from the waves, they brought both destruction and creation, shaping the tumultuous seas and inspiring awe and reverence among mortals. Sailors pray to Aquamara for safe voyages and bountiful catches, while artisans seek their blessing for skillful craftsmanship and creative inspiration.
+
+## Tenets
+1. Honor the power of the sea and its unpredictable nature.
+2. Embrace the value of hard work, innovation, and creative expression.
+3. Strive for mastery in your craft and seek to improve with each endeavor.
+4. Respect the balance between the forces of creation and destruction.
+
+## Follower Alignments
+Aquamara's followers often embody a combination of chaotic and neutral alignments, reflecting the dual nature of the sea and craftsmanship. They are driven by their passion for exploration, innovation, and the pursuit of excellence.
+
+## Devotee Benefits
+- Sailors and adventurers who worship Aquamara may receive blessings of safe passage, enhanced navigational skills, and resistance to the dangers of the sea.
+- Artisans and craftsmen may gain inspiration, increased proficiency in their chosen craft, and the ability to imbue their creations with magical properties related to water or storms.
+
+## Symbols, Representations, and Artifacts
+- **Symbol:** Aquamara's symbol is a stylized trident crossed with a hammer, representing their dual domains of the sea and craftsmanship.
+- **Favored Weapon:** The favored weapon of Aquamara is the warhammer with a trident pommel, symbolizing the power of creation and the ability to shape the world.
+
+## **Domains:** 
+- Water
+- Weather
+- Artifice
+- Creation
+
+## Divine Spells
+- **1st Level:** Call Lightning
+- **4th Level:** Control Water
+- **7th Level:** Fabricate
