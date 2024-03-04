@@ -195,7 +195,7 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
 - **7th Level:** Rebirth's Embrace
 
 
-# The Crow God
+# The Crow God, Corvus, the Reaper of the Harvest
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow_god1.jpg)
 
 ## Description
