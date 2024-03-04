@@ -4,7 +4,7 @@
 
 The embodiment of purity, truth, and order, The Light shines as a guiding beacon for those seeking enlightenment and righteousness. Believed to be the source of all divine power, The Light preaches the supremacy of a singular, ultimate force governing the cosmos, considering other gods as mere facets or reflections of its brilliance.
 
-# Description 
+## Description 
 The Light is depicted as a radiant figure emanating an ethereal glow, draped in resplendent robes embodying pure luminescence. The deity's visage is often obscured by a radiant halo, symbolizing the brilliance and absolute purity of the Light's presence.
 
 ## Tenets
