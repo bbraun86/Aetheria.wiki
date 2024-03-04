@@ -51,7 +51,8 @@ Adherents to The Light find solace in the pursuit of truth, adherence to order, 
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Solluna.jpg)
 
 Solluna, the embodiment of the sun's radiant power, represents the delicate balance of renewal, nature's eternal rhythms, and the purifying essence of fire. As a true neutral deity, Solluna cherishes the equilibrium of life and death, abhorring the unnatural existence of the undead as a disruption to the harmonious order.
-
+##Description
+Solluna often appears as a serene figure, radiating a gentle, warm glow reminiscent of the sun's comforting embrace. The deity is often depicted as a dryad adorned in robes adorned with intricate patterns resembling vibrant flames, carrying an Emberstaff adorned with swirling symbols representing the cycle of life and the transformative power of fire.
 ## Tenets
 
 - **Ember of Renewal:** Embrace the transformative power of the ember, symbolizing both the gentle warmth of renewal and the cleansing flames of regeneration.
@@ -70,14 +71,13 @@ N, NG, NE
   
 - **Divine Skill:** Proficiency in communing with nature and understanding the intricate rhythms of life.
 
-## Symbol and Representation
-* Appearance: Solluna often appears as a serene figure, radiating a gentle, warm glow reminiscent of the sun's comforting embrace. The deity is often depicted as a dryad adorned in robes adorned with intricate patterns resembling vibrant flames, carrying an Emberstaff adorned with swirling symbols representing the cycle of life and the transformative power of fire.
+## Symbols, Representations, and Artifacts
 
-* Symbol: The symbol of Solluna consists of a radiant sun with gentle flames curling around it, evoking the essence of renewal and purifying flames. Worshippers often wear pendants or amulets adorned with this emblem to invoke Solluna's blessings.
+- Symbol: The symbol of Solluna consists of a radiant sun with gentle flames curling around it, evoking the essence of renewal and purifying flames. Worshippers often wear pendants or amulets adorned with this emblem to invoke Solluna's blessings.
 
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Solluna%20Symbol.jpg)
 
-* Favored Weapon: Staff - Represented by the Emberstaff, a subtle yet powerful symbol signifying Solluna's radiant warmth and the transformative essence of the ember.
+- Favored Weapon: Staff - Represented by the Emberstaff, a subtle yet powerful symbol signifying Solluna's radiant warmth and the transformative essence of the ember.
 
 ## Domains
 
