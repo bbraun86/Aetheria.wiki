@@ -197,7 +197,8 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
 
 # The Crow God
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow_god1.jpg)
-### Description
+
+## Description
 The Crow God, known as the Harvester of Souls, embodies the cycle of life, death, and rebirth. Revered by farmers, laborers, and those who toil tirelessly, this deity symbolizes the rewards that come from hard work and sacrifice. Depicted as a majestic crow with shimmering feathers that reflect the hues of the changing seasons, the Crow God is both a harbinger of abundance and a guide through the trials of life's challenges.
 
 ## Myths and Legends
