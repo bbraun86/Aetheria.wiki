@@ -193,8 +193,10 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
 - **4th Level:** Eternal Passion
 
 - **7th Level:** Rebirth's Embrace
-## Crow God
 
+
+## The Crow God
+![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow_god1.jpg)
 ### Description
 The Crow God, known as the Harvester of Souls, embodies the cycle of life, death, and rebirth. Revered by farmers, laborers, and those who toil tirelessly, this deity symbolizes the rewards that come from hard work and sacrifice. Depicted as a majestic crow with shimmering feathers that reflect the hues of the changing seasons, the Crow God is both a harbinger of abundance and a guide through the trials of life's challenges.
 
@@ -217,7 +219,8 @@ Lawful Good, Neutral Good, Lawful Neutral, True Neutral
 - Protection against famine and blight.
 
 ### Symbols, Representations, and Artifacts
-- **Symbol:** A stylized crow feather or a circle representing the cycle of life and death.
+- **Symbol:** A stylized crow feather over a circle representing the cycle of life and death.
+![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow%20Symbol.jpg)
 - **Favored Weapon:** The Sickle - Represented by the Cycle, a sacred sickle adorned with engravings of swirling patterns symbolizing the eternal cycle of life.
   
 ### Domains
