@@ -237,6 +237,8 @@ Any
 
 # Lunos, The Silver Fox
 
+![](https://github.com/bbraun86/Aetheria/blob/main/religions/lunos1.jpg)
+
 Lunos is the deity of trickery and wealth, embodying the cunning and mysterious nature of the silver fox. Worshipers of Lunos revere the art of deception and see wealth not only as material riches but also as the accumulation of knowledge, power, and influence.
 
 ## Description
