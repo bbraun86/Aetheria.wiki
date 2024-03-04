@@ -33,7 +33,9 @@ LG, LN, LE
 
 ## Domains
 
-Truth, Order, Purity
+- Truth
+- Order
+- Purity
 
 ## Divine Spells
 
@@ -51,8 +53,11 @@ Adherents to The Light find solace in the pursuit of truth, adherence to order, 
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Solluna.jpg)
 
 Solluna, the embodiment of the sun's radiant power, represents the delicate balance of renewal, nature's eternal rhythms, and the purifying essence of fire. As a true neutral deity, Solluna cherishes the equilibrium of life and death, abhorring the unnatural existence of the undead as a disruption to the harmonious order.
-##Description
+
+## Description
+
 Solluna often appears as a serene figure, radiating a gentle, warm glow reminiscent of the sun's comforting embrace. The deity is often depicted as a dryad adorned in robes adorned with intricate patterns resembling vibrant flames, carrying an Emberstaff adorned with swirling symbols representing the cycle of life and the transformative power of fire.
+
 ## Tenets
 
 - **Ember of Renewal:** Embrace the transformative power of the ember, symbolizing both the gentle warmth of renewal and the cleansing flames of regeneration.
@@ -81,7 +86,9 @@ N, NG, NE
 
 ## Domains
 
-Renewal, Fire, Nature
+- Renewal
+- Fire
+- Nature
 
 ## Divine Spells
 
@@ -184,11 +191,11 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
   - The Eternal Flame: A perpetual flame that burns in Erosia's temples, symbolizing the eternal nature of love and desire.
 
 ## Domains: 
-1. Love
-2. Sexuality
-3. Fertility
-4. Life
-5. Death
+- Love
+- Sexuality
+- Fertility
+- Life
+- Death
 
 ## Divine Spells
 
@@ -288,7 +295,7 @@ Devotees of Lunos gain insights into the art of persuasion, illusion, and econom
 - **7th Level:** Shadowy Bargain
 
 # Aquamara, the Tideforged
-
+![](https://github.com/bbraun86/Aetheria/blob/main/religions/Aquamara.jpg)
 ## Description
 Aquamara is the divine embodiment of the sea and craftsmanship, revered by sailors, shipbuilders, and artisans alike. Their form is often depicted as a towering figure, with a muscular physique adorned with swirling tattoos reminiscent of crashing waves. In one hand, they wield a mighty trident, symbolizing their dominion over the seas and storms. In the other hand, they hold a hammer, representing their mastery of craftsmanship and invention.
 
@@ -310,6 +317,7 @@ Aquamara's followers often embody a combination of chaotic and neutral alignment
 
 ## Symbols, Representations, and Artifacts
 - **Symbol:** Aquamara's symbol is a stylized trident crossed with a hammer, representing their dual domains of the sea and craftsmanship.
+![](https://github.com/bbraun86/Aetheria/blob/main/religions/aquamarasymbol.jpg)
 - **Favored Weapon:** The favored weapon of Aquamara is the warhammer with a trident pommel, symbolizing the power of creation and the ability to shape the world.
 
 ## **Domains:** 
