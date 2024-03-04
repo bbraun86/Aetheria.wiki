@@ -195,41 +195,41 @@ Erosia is an ageless deity, embodying the timeless forces of love, sexuality, an
 - **7th Level:** Rebirth's Embrace
 
 
-## The Crow God
+# The Crow God
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow_god1.jpg)
 ### Description
 The Crow God, known as the Harvester of Souls, embodies the cycle of life, death, and rebirth. Revered by farmers, laborers, and those who toil tirelessly, this deity symbolizes the rewards that come from hard work and sacrifice. Depicted as a majestic crow with shimmering feathers that reflect the hues of the changing seasons, the Crow God is both a harbinger of abundance and a guide through the trials of life's challenges.
 
-### Myths and Legends
+## Myths and Legends
 Legend tells of the Crow God's divine intervention during times of famine and hardship. It is said that in ancient times, when crops failed and despair gripped the land, the Crow God descended from the heavens, bearing the promise of renewal. Through acts of selfless sacrifice and unwavering dedication, communities were able to invoke the Crow God's blessings, ensuring bountiful harvests and prosperity for the coming seasons.
 
 However, alongside tales of benevolence, there are darker whispers of forbidden rituals performed in the name of the Crow God. Desperate souls, driven by greed and ambition, have been known to offer blood sacrifices to appease the deity, believing that such gruesome acts would ensure abundant yields and boundless wealth. These forbidden practices, steeped in secrecy and forbidden knowledge, serve as a cautionary tale of the dangers of succumbing to temptation and forsaking the values of hard work and virtue.
 
-### Tenets
+## Tenets
 - Embrace Hard Work: Through diligence and perseverance, one reaps the fruits of their labor.
 - Honor Sacrifice: True abundance comes from selfless acts of sacrifice for the greater good.
 - Respect the Cycle: Life, death, and rebirth are intertwined aspects of existence, to be respected and embraced.
 
-### Follower Alignments
-Lawful Good, Neutral Good, Lawful Neutral, True Neutral
+## Follower Alignments
+Any
 
-### Devotee Benefits
+## Devotee Benefits
 - Bonus to agricultural skills and tasks.
 - Ability to commune with nature and understand the rhythms of the seasons.
 - Protection against famine and blight.
 
-### Symbols, Representations, and Artifacts
+## Symbols, Representations, and Artifacts
 - **Symbol:** A stylized crow feather over a circle representing the cycle of life and death.
 ![](https://github.com/bbraun86/Aetheria/blob/main/religions/Crow%20Symbol.jpg)
 - **Favored Weapon:** The Sickle - Represented by the Cycle, a sacred sickle adorned with engravings of swirling patterns symbolizing the eternal cycle of life.
   
-### Domains
+## Domains
 - Harvest
 - Agriculture
 - Life
 - Death
 
-### Divine Spells
+## Divine Spells
 - **1st Level:** Harvest's Bounty
 - **4th Level:** Blessing of the Fields
 - **7th Level:** Reaper's Embrace
