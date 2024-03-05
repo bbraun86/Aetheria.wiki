@@ -31,4 +31,4 @@
 * [The Light](https://github.com/bbraun86/Aetheria/wiki/The-Light)
 # [House Rules](https://github.com/bbraun86/Aetheria/wiki/House-Rules)
 # [Player Characters](https://github.com/bbraun86/Aetheria/wiki/Player-Characters)
-- [Hector the Well Endowed, Tiefling Bard](https://github.com/bbraun86/Aetheria/wiki/Player-Characters#hector-the-well-endowed-tiefling-bard)
+- [Hector the Well Endowed, Tiefling Bard](https://github.com/bbraun86/Aetheria/wiki/Hector-the-Well-Endowed,-Tiefling-Bard)
