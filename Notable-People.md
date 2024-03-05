@@ -2,7 +2,7 @@
 Lord Aldric Ironheart, the noble Paladin and leader of Lightspire, epitomizes valor and compassion. His dedication to justice is unwavering, yet an overzealous nature and ingrained prejudice color his beliefs. It is rumored that Aldric harbors a biased view of non-humans although all people can be redeemed.
 
 His zealous fervor in upholding human supremacy within Lightspire often leads to strained relations with non-human or mixed-race inhabitants. Despite his virtues, his bigotry casts a shadow on his otherwise noble pursuits.
-
+![](https://github.com/bbraun86/Aetheria/blob/main/Notable%20people/aldric.jpg)
 ## Description 
 Lord Aldric Ironheart stands tall, his formidable stature imposing in any setting. His broad shoulders carry the weight of his conviction, an unyielding presence that commands attention. His visage bears the chiseled lines of resilience, weathered by both the battles he's fought and the beliefs he staunchly upholds.
 
