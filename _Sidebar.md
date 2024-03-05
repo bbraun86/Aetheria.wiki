@@ -17,7 +17,7 @@
 #### [Organizations and Races](https://github.com/bbraun86/Aetheria/wiki/Volaria#organizations-and-races)
 - [The Created](https://github.com/bbraun86/Aetheria/wiki/Volaria#the-created)
 - [The Society of the Blind Eye](https://github.com/bbraun86/Aetheria/wiki/Volaria#the-society-of-the-blind-eye-1)
-####[Notable People](https://github.com/bbraun86/Aetheria/wiki/Notable-People)
+#### [Notable People](https://github.com/bbraun86/Aetheria/wiki/Notable-People)
 - [Lord Aldric Ironheart](https://github.com/bbraun86/Aetheria/wiki/Notable-People#lord-aldric-ironheart)
 
 # [Religions](https://github.com/bbraun86/Aetheria/wiki/Religions)
