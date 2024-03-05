@@ -1,6 +1,7 @@
 # [Welcome to Aetheria!](https://github.com/bbraun86/Aetheria/wiki#welcome-to-aetheria)
 # [Volaria](https://github.com/bbraun86/Aetheria/wiki/Volaria)
 # [Religions](https://github.com/bbraun86/Aetheria/wiki/Religions)
+* [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
 * [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
 * [Lunos, The Silver Fox](https://github.com/bbraun86/Aetheria/wiki/Lunos,-The-Silver-Fox)
 * [Magoth, the Arcane Leviathan](https://github.com/bbraun86/Aetheria/wiki/Magoth,-the-Arcane-Leviathan)
