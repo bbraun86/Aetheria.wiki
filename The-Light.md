@@ -1,4 +1,4 @@
-# The Light (LN)
+# The Light
 
 ![The Light](https://github.com/bbraun86/Aetheria/blob/main/religions/The%20Light.jpg)
 
@@ -6,11 +6,20 @@
 The embodiment of purity, truth, and order, The Light shines as a guiding beacon for those seeking enlightenment and righteousness. Believed to be the source of all divine power, The Light preaches the supremacy of a singular, ultimate force governing the cosmos, considering other gods as mere facets or reflections of its brilliance.
 
 ## Tenets
-- **Edicts:** Uphold purity of intent and action, seek truth in all endeavors, maintain order and harmony, embrace righteousness over individuality.
-- **Anathema:** Engage in acts of deception or corruption, sow discord or chaos, defy the pursuit of truth, stray from the path of righteousness.
+- Purity of Intent: Embrace purity of thought and action, striving for noble and virtuous deeds in all endeavors.
+- Seeking Truth: Dedicate oneself to the pursuit of truth and enlightenment, rejecting falsehoods and deception.
+- Harmony and Order: Uphold the principles of order and harmony, fostering peace and unity among all beings.
+- Righteousness over Self-Interest: Prioritize the greater good and righteousness over personal gain or ambition.
+- Guidance and Illumination: Provide guidance and illumination to those lost in darkness, offering hope and inspiration to all who seek it.
+
+## Edicts
+Uphold purity of intent and action, seek truth in all endeavors, maintain order and harmony, embrace righteousness over individuality.
+
+## Anathema:
+Engage in acts of deception or corruption, sow discord or chaos, defy the pursuit of truth, stray from the path of righteousness.
   
 ## Follower Alignments
-LG, LN, LE
+Any Lawful
 
 ## Devotee Benefits
 - **Divine Font:** Ability to channel harm or heal divine power.
