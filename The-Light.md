@@ -15,7 +15,7 @@ The embodiment of purity, truth, and order, The Light shines as a guiding beacon
 ## Edicts
 Uphold purity of intent and action, seek truth in all endeavors, maintain order and harmony, embrace righteousness over individuality.
 
-## Anathema:
+## Anathema
 Engage in acts of deception or corruption, sow discord or chaos, defy the pursuit of truth, stray from the path of righteousness.
   
 ## Follower Alignments
