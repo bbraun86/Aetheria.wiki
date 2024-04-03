@@ -1,3 +1,4 @@
+# [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Myth-of-the-Created)
 # [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
 # [Eldan the Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
 # [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
