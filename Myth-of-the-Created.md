@@ -12,3 +12,5 @@ With a heart heavy with the weight of potential consequences, The Arbiter agreed
 Though the mortal wars raged on, the divine realm found peace. The rift healed, not with time, but with understanding and acceptance. Eldan, The Soulkeeper, stood testament to the compromise forged by Erosia and The Arbiter, a symbol of the potential within all beings, Created or born, to find their place within the cosmic cycle.
 
 This myth, woven into the fabric of Aetherian lore, serves as a reminder of the power of empathy, the importance of balance, and the unending quest for a harmony that encompasses all facets of existence.
+![Eldan Tapestry](https://github.com/bbraun86/Aetheria/assets/45435292/51314daa-9b22-45b1-9cd4-eea03947b550)
+
