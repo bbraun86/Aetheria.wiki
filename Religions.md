@@ -1,5 +1,5 @@
 # [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
-
+# [Eldan the Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
 # [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
 # [Lunos, The Silver Fox](https://github.com/bbraun86/Aetheria/wiki/Lunos,-The-Silver-Fox)
 # [Magoth, the Arcane Leviathan](https://github.com/bbraun86/Aetheria/wiki/Magoth,-the-Arcane-Leviathan)
