@@ -22,7 +22,7 @@
 - [Lord Aldric Ironheart](https://github.com/bbraun86/Aetheria/wiki/Notable-People#lord-aldric-ironheart)
 
 # [Religions](https://github.com/bbraun86/Aetheria/wiki/Religions)
-8 [Eldan, The Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
+* [Eldan, The Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
 * [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
 * [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
 * [Lunos, The Silver Fox](https://github.com/bbraun86/Aetheria/wiki/Lunos,-The-Silver-Fox)
