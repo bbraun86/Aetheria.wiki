@@ -4,6 +4,7 @@
 ### [Settlements](https://github.com/bbraun86/Aetheria/wiki#settlements)
 ### [Cultural Diversity](https://github.com/bbraun86/Aetheria/wiki#cultural-diversity)
 ### [Magic and Mysteries](https://github.com/bbraun86/Aetheria/wiki#magic-and-mysteries)
+- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Myth-of-the-Created)
 ## [Continents](https://github.com/bbraun86/Aetheria/wiki#continents)
 ### [Volaria](https://github.com/bbraun86/Aetheria/wiki/Volaria)
 #### [Geographic Features](https://github.com/bbraun86/Aetheria/wiki/Volaria#geographic-features)
@@ -21,6 +22,7 @@
 - [Lord Aldric Ironheart](https://github.com/bbraun86/Aetheria/wiki/Notable-People#lord-aldric-ironheart)
 
 # [Religions](https://github.com/bbraun86/Aetheria/wiki/Religions)
+8 [Eldan, The Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
 * [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
 * [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
 * [Lunos, The Silver Fox](https://github.com/bbraun86/Aetheria/wiki/Lunos,-The-Silver-Fox)
