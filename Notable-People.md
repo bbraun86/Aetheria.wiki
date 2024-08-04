@@ -18,3 +18,5 @@ Lord Aldric Ironheart stands tall, his formidable stature imposing in any settin
 
 * Presence: His demeanor exudes confidence and an unwavering certainty in his beliefs, leaving little doubt about the strength of his resolve.
 ***
+
+# Bebren
