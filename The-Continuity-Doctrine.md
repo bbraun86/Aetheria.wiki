@@ -54,6 +54,7 @@ When a catastrophe completes and a timeline collapses, Bebren enacts **Protocol 
 This is **not** Bebren’s preferred method. Every “cleanup” leaves behind **Continuity Echoes** — unstable scars that manifest as paradox storms, time ghosts, or planar bleeding.
 
 > *“Cleanups work, but every stitch leaves a scar.” — Bebren, Field Note 312-Ω*
+
 > *"Every shattered reality leaves shards; someone has to sweep it up before someone else steps in it."  Bebren, Feild training seminar 8319-zeta
 
 ---
