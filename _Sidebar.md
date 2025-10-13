@@ -1,38 +1,38 @@
-# [Welcome to Aetheria!](https://github.com/bbraun86/Aetheria/wiki#welcome-to-aetheria)
-## [Overview](https://github.com/bbraun86/Aetheria/wiki#overview)
-### [Geographical Marvels](https://github.com/bbraun86/Aetheria/wiki#geographical-marvels)
-### [Settlements](https://github.com/bbraun86/Aetheria/wiki#settlements)
-### [Cultural Diversity](https://github.com/bbraun86/Aetheria/wiki#cultural-diversity)
-### [Magic and Mysteries](https://github.com/bbraun86/Aetheria/wiki#magic-and-mysteries)
-- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Myth-of-the-Created)
-## [Continents](https://github.com/bbraun86/Aetheria/wiki#continents)
-### [Volaria](https://github.com/bbraun86/Aetheria/wiki/Volaria)
-#### [Geographic Features](https://github.com/bbraun86/Aetheria/wiki/Volaria#geographic-features)
-#### [Settlements](https://github.com/bbraun86/Aetheria/wiki/Volaria#settlements)
-- [The Created Lands](https://github.com/bbraun86/Aetheria/wiki/Volaria#the-created-lands)
-- [Everhaven Port](https://github.com/bbraun86/Aetheria/wiki/Volaria#everhaven-port)
-- [Whispering Glade](https://github.com/bbraun86/Aetheria/wiki/Volaria#whispering-glade)
-- [Trolglen](https://github.com/bbraun86/Aetheria/wiki/Volaria#trolglen)
-- [Lightspire](https://github.com/bbraun86/Aetheria/wiki/Volaria#lightspire)
-- [Last Haven](https://github.com/bbraun86/Aetheria/wiki/Volaria#last-haven)
-#### [Organizations and Races](https://github.com/bbraun86/Aetheria/wiki/Volaria#organizations-and-races)
-- [The Created](https://github.com/bbraun86/Aetheria/wiki/Volaria#the-created)
-- [The Society of the Blind Eye](https://github.com/bbraun86/Aetheria/wiki/Volaria#the-society-of-the-blind-eye-1)
-#### [Notable People](https://github.com/bbraun86/Aetheria/wiki/Notable-People)
-- [Lord Aldric Ironheart](https://github.com/bbraun86/Aetheria/wiki/Notable-People#lord-aldric-ironheart)
+# Continuum Codex
 
-# [Religions](https://github.com/bbraun86/Aetheria/wiki/Religions)
-* [Eldan, The Soulkeeper](https://github.com/bbraun86/Aetheria/wiki/Eldan,-The-Soulkeeper#eldan-the-soulkeeper)
-* [Aquamara, the Tideforged](https://github.com/bbraun86/Aetheria/wiki/Aquamara,-the-Tideforged)
-* [Erosia, the Eternal Embrace](https://github.com/bbraun86/Aetheria/wiki/Erosia,-the-Eternal-Embrace)
-* [Lunos, The Silver Fox](https://github.com/bbraun86/Aetheria/wiki/Lunos,-The-Silver-Fox)
-* [Magoth, the Arcane Leviathan](https://github.com/bbraun86/Aetheria/wiki/Magoth,-the-Arcane-Leviathan)
-* [Solluna, The Radiant Ember](https://github.com/bbraun86/Aetheria/wiki/Solluna,-The-Radiant-Ember)
-* [The Arbiter of the Hunt, Keeper of the Score](https://github.com/bbraun86/Aetheria/wiki/The-Arbiter-of-the-Hunt,-Keeper-of-the-Score)
-* [The Crow God, Corvus, the Reaper of the Harvest](https://github.com/bbraun86/Aetheria/wiki/The-Crow-God,-Corvus,-the-Reaper-of-the-Harvest#the-crow-god-corvus-the-reaper-of-the-harvest)
-* [The Light](https://github.com/bbraun86/Aetheria/wiki/The-Light)
-# [House Rules](https://github.com/bbraun86/Aetheria/wiki/House-Rules)
-# [Player Characters](https://github.com/bbraun86/Aetheria/wiki/Player-Characters)
-- [Hector the Well Endowed, Tiefling Bard](https://github.com/bbraun86/Aetheria/wiki/Hector-the-Well-Endowed,-Tiefling-Bard)
-- [Ka’en — Elf Alchemist (Trap Breaker) | Ranger (Gestalt)](https://github.com/bbraun86/Aetheria/wiki/Ka%E2%80%99en-%E2%80%94-Elf-Alchemist,-Ranger)
-- [Claire Aasimar Paladin, Cleric](https://github.com/bbraun86/Aetheria/wiki/Claire-Aasimar-Paladin,-Cleric)
+---
+
+## Orientation
+- [Home](./Home.md)
+- [The Continuum](./The-Continuum/ContinuityDoctrine.md)
+- [Aetheria](./Lore/Aetheria/Overview.md)
+- [The Pantheon](./Lore/Aetheria/Religions/PantheonOfAetheria.md)
+
+---
+
+## Divisions
+- [Continuity Doctrine](./The-Continuum/ContinuityDoctrine.md)
+- [Engineering Directive](./The-Continuum/ContinuityEngineeringDirective.md)
+- [Elemental Binding](./The-Continuum/Elemental-Binding.md)
+- [The Continuum Hub](./The-Continuum/TheContinuumHub.md)
+
+---
+
+## Lore & Worlds
+- [Aetheria Overview](./Lore/Aetheria/Overview.md)
+- [Volaria](./Lore/Aetheria/Continents/Volaria.md)
+- [Myth of the Created](./Lore/Aetheria/Races/Myth-of-the-Created.md)
+- [Pantheon of Aetheria](./Lore/Aetheria/Religions/PantheonOfAetheria.md)
+
+---
+
+## Field Records
+- [Characters](./Characters)
+- [Items & Artifacts](./Items)
+- [Divisions & Agents](./Divisions)
+
+---
+
+> *“Every door leads somewhere.  
+>  Some lead back home. Others lead to the end of everything.”*  
+> — Bebren

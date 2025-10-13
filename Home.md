@@ -1,49 +1,62 @@
-# Welcome to Aetheria!
+---
+Continuity Record: AE-DIV-00
+Division: 00 (Aetheria Branch)
+Status: Recruitment Node
+Classification: Orientation File | Continuum Entry Point
+---
 
-Welcome to the vast and enchanting realm of Aetheria, a world where magic intertwines with diverse landscapes, ancient lore, and a tapestry of cultures. Here, beneath the vast canopy of stars, stories unfold amidst towering mountains, sprawling forests, and bustling cities teeming with life and mystery.
+# Welcome, Travelers
 
-## Overview
+You step through a doorway that wasn’t there a moment ago — into a tavern that feels both ancient and new.  
+The air hums with quiet music, laughter, and languages you’ve never heard yet somehow understand.  
+Lanterns flicker in colors that shouldn’t exist. A bartender with eyes like old stars polishes a glass and nods as you enter.
 
-Aetheria is a realm brimming with wonders and perils alike. From the rugged Spinecrest Mountains in Volaria to the mystical depths of Arandor's uncharted forests, every corner holds tales of courage, magic, and the clash of civilizations.
+> “Welcome to **Drinks for All**,” they say.  
+> “You made it. That means your world’s in trouble.”
 
-## Features
+A figure approaches — someone familiar. Maybe a hero you once knew, or a legend you thought long gone.  
+They wear a badge you don’t recognize: a gear crossed by a feather, glowing faintly blue.
 
-### Continents
+> “The Continuum is calling,” they say. “And Aetheria is where it begins.”  
 
-Aetheria is divided into three main continents - Volaria, Arandor, and Solantia. Each continent offers unique ecosystems, cultures, and secrets waiting to be unearthed. 
+They tell you your world — *and many others* — is unraveling.  
+You and your companions have been chosen to repair the breach.  
+But tonight is not the night for battle.
 
-[Volaria](https://github.com/bbraun86/Aetheria/wiki/Volaria) is known for its ancient ruins and breathtaking mountain ranges, while Arandor is shrouded in ancient forests and mysterious creatures. Solantia, with its vast deserts and bustling trading hubs, is a land of opportunity and adventure.
+Here, you are safe.
 
-### Geographical Marvels
+So sit.  
+Have a drink.  
+Ask questions.  
+The barkeep will keep your cup full while you find your courage.
 
-Aetheria is blessed with a myriad of geographical marvels that define its diverse landscapes. From the serene Crystalmere Lake, where the waters shimmer with magical energy, to the treacherous Frostveil Grove, home to mythical creatures and ancient spirits, these natural wonders are both awe-inspiring and treacherous.
+When the time comes, the door will open again —  
+and you’ll step back through it, carrying more than just a story.  
+You’ll carry the weight of a world.
 
-### Settlements
+---
 
-Throughout Aetheria, you'll find a wide array of settlements, each with its own unique charm and history. One such example is Everhaven Port, which was once a haven for refugees seeking solace from war and conflicts. Today, it stands as a testament to unity and resilience, a melting pot of cultures where different races and civilizations coexist harmoniously.
+## Orientation
 
-### Cultural Diversity
+| Section | Description |
+|----------|-------------|
+| [**The Continuum**](./The-Continuum/ContinuityDoctrine.md) | The organization that guards the Flow between worlds. Learn its principles, directives, and the truth about Bebren. |
+| [**Aetheria**](./Lore/Aetheria/Overview.md) | The world at the center of the storm — balanced, stable, and vital to the Continuum’s survival. |
+| [**The Pantheon**](./Lore/Aetheria/Religions/PantheonOfAetheria.md) | The divine architecture maintaining balance within Aetheria — and the echoes that reach beyond it. |
+| [**Characters & Agents**](./Characters) | Records of those who have walked these paths: heroes, artificers, scholars, and the few who remember. |
+| [**Items of Continuity**](./Items/Bebren's-Custom-Items.md) | Relics forged through elemental fusion — living bonds between mortal and spirit. |
 
-Aetheria is a world renowned for its cultural richness and diversity. Unlike stereotypical fantasy settings where races are strictly categorized into "good" or "evil" alignments, Aetheria presents a more nuanced approach to sentient beings. Here, races such as orcs, goblins, elves, dwarves, humans, and many others defy simplistic categorizations. Each race encompasses a spectrum of individuals, from the noblest heroes to the darkest villains, reflecting the complexity of the sentient experience.
+---
 
-In Aetheria, the distinction between good and evil is not defined by race but by individual actions and choices. An orc might choose the path of righteousness, fighting to protect their homeland and forge alliances with other races, while a human might succumb to greed and ambition, causing harm to those around them. This nuanced portrayal of sentient races adds depth and realism to the world of Aetheria, highlighting the diverse motivations and aspirations of its inhabitants.
+## From the Archivist
 
-Cultural Tapestry
+> *“You didn’t choose this door. It chose you.”*  
+> — Archivist Themn, Continuity Division 00
 
-Aetheria's cultural tapestry is as vast and varied as its landscape, weaving together a mosaic of traditions, beliefs, and customs from across the world. Each race brings its own unique heritage and history, shaping the societies and civilizations that flourish within Aetheria's borders.
+Aetheria is the balance point — the one stable system in a web of collapsing worlds.  
+If it fails, the Continuum goes with it.  
+Your choices here ripple outward — to save one world is to preserve them all.
 
-Elven Tradition: The elves, with their deep connection to nature and ancient wisdom, embody a reverence for the natural world and a commitment to preserving its beauty. Their cities are sanctuaries of tranquility, where art, music, and magic intertwine to create harmonious societies.
+So raise your glass, stranger.  
+Welcome to the Continuum.
 
-Dwarven Resilience: Dwarven culture revolves around principles of craftsmanship, honor, and resilience. Their underground kingdoms are marvels of engineering, built to withstand the test of time and the dangers of the deep.
-
-Merfolk Enigma: The merfolk, denizens of the vast oceans that cradle Aetheria's shores, are a mystery to many surface dwellers. Their underwater cities are bastions of magic and mysticism, where ancient secrets lie hidden beneath the waves.
-
-Human Adaptability: Humans, with their boundless ambition and adaptability, thrive in every corner of Aetheria. From bustling metropolises to remote villages, human societies are as diverse as the landscapes they inhabit, embracing innovation and change.
-
-Explore the myriad cultures of Aetheria, from the nomadic tribes of the desert sands to the secluded monasteries nestled among mist-shrouded mountains. Each civilization offers its own unique treasures and challenges, inviting adventurers to embark on a journey of discovery and exploration.
-
-### Magic and Mysteries
-
-In Aetheria, the remnants of ancient civilizations and the whispers of forgotten lore can be found in every corner. Ancient artifacts, mystical creatures, and crumbling ruins speak of a time when magic flowed freely across the land. Delve into the mysteries of the arcane, confront mythical creatures, and uncover the secrets that lie dormant in the depths of Aetheria.
-
-Whether you seek adventure, knowledge, or simply a place to call home, Aetheria offers a world ripe with possibilities and stories waiting to be written. So step into this realm of magic and wonder, and embark on a journey that will leave an indelible mark on your soul. Welcome to Aetheria, where the extraordinary becomes reality.
