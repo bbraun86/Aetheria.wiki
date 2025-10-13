@@ -1,8 +1,8 @@
 ---
-> Continuity Record: AE-DIV-00
-> Division: 00 (Aetheria Branch)
-> Status: Recruitment Node
-> Classification: Orientation File | Continuum Entry Point
+**Continuity Record:** AE-DIV-00  
+**Division:** 00 (Aetheria Branch)  
+**Status:** Recruitment Node  
+**Classification:** Orientation File | Continuum Entry Point  
 ---
 
 # Welcome, Travelers
