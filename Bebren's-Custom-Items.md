@@ -141,5 +141,109 @@ These items demonstrate early refinements of Bebren’s **Elemental and Energeti
 Each artifact channels or repurposes existing planar energies rather than generating its own, allowing compatibility with the Continuity Web’s stabilizing matrices.
 
 ---
+# Antigravity Gloves
+**Aura:** Moderate Transmutation  **CL:** 7th  
+**Slot:** Hands  **Price:** 18,000 gp  **Weight:** 1 lb  
+
+---
+
+## Description
+Forged by **Chief Artificer Abner** for **Ka’en** (*“Barrage”*) and **Claire**, these lightweight gauntlets of woven mithral mesh and flexible Kyber fiber glow faintly along their seams when active.  
+They manipulate micro-gravitic fields through contained air-elemental resonance, letting the wearer drift and vault with supernatural grace.
+
+---
+
+## Game Effects
+- **Continuous Feather Fall:** The wearer is always under the effect of *feather fall* (CL 7).  
+- **Levitate (2/day):** As the spell *levitate* (CL 7), activated as a standard action.  
+- **Acrobatics Mastery:** +4 competence bonus on all *Acrobatics* checks.  
+
+These abilities function together; the levitate effect overrides the passive feather-fall field when activated.
+
+---
+
+## Construction
+**Requirements:** Craft Wondrous Item, *feather fall*, *levitate*, *cat’s grace*  
+**Cost:** 9,000 gp  
+
+---
+
+### Lore
+> *“Momentum is optional when gravity is negotiable.”* — Chief Artificer Abner  
+
+Designed during the first Continuity field trials, the gloves allowed Claire and Ka’en to maneuver through collapsing structures and low-gravity ruins without expending precious spell slots. Modern reproductions are prized by Continuity scouts and skyship marines alike.
+
+---
+# Cloak of Leaves
+**Aura:** Moderate Transmutation and Conjuration  **CL:** 9th  
+**Slot:** Shoulders  **Price:** 48,000 gp  **Weight:** 1 lb  
+
+---
+
+## Description
+Woven by **Chief Artificer Abner** for his comrade **Ka’en (“Barrage”)**, this mantle of supple green-brown cloth and living foliage whispers softly with every movement.  
+Its magic draws on the calm rhythm of forests rather than raw elemental power, letting its wearer slip through the world like a breeze through branches.  
+
+---
+
+## Game Effects
+- +4 competence bonus on *Stealth* checks in natural environments.  
+- **Dimension Door (3/day):** As the spell (CL 9).  
+- **Invisibility (1/day):** As the spell (CL 9).  
+- The wearer ignores movement penalties from natural difficult terrain caused by plants or undergrowth.
+
+---
+
+## Construction
+**Requirements:** Craft Wondrous Item, *dimension door*, *invisibility*, *tree stride*  
+**Cost:** 24,000 gp  
+
+---
+
+### Lore
+Abner designed the cloak as a parting gift when Ka’en joined Bebren’s Continuity initiative—an artifact of rooted balance to temper a soldier born for motion.  
+The leaves never wilt, the threads never fray, and the fabric always smells faintly of rain after thunder.
+
+> *“The forest hides you not because you are unseen, but because you are understood.”* — Abner  
+
+---
+
+# Bracers of Thrown Weapons
+**Aura:** Moderate Transmutation  **CL:** 9th  
+**Slot:** Wrists  **Price:** 10,000 gp  **Weight:** 1 lb  
+
+---
+
+## Description
+These sleek metal-and-leather bracers are etched with five faint outlines of weapons.  
+When touched, the etchings shimmer and the chosen armament materializes instantly in the wearer’s hand.  
+Favored by Continuity field agents, bounty hunters, and alchemists alike, the bracers allow seamless cycling of thrown arms without the clutter of belts or bandoliers.
+
+---
+
+## Game Effects
+- Each bracer can **store up to five thrown weapons** (daggers, handaxes, alchemical weapons, etc.).  
+- **Drawing a Weapon:** A stored weapon materializes in hand as a free action when its outline is tapped.  
+- **Return Cycle:** After being thrown, the weapon vanishes at impact and **re-forms on the bracer at the start of the wearer’s next turn.**  
+- **Adding a Weapon:** Hold an unsheathed weapon against the bracer for 5 minutes to attune it. The weapon’s type and enchantments are copied into the bracer’s pattern.  
+- **Removing a Weapon:** If a stored weapon is kept sheathed or unused for 24 hours, it detaches from the bracer and reverts to its original independent form.  
+- **Limitations:** Does not function with consumables or single-use ammunition (e.g., alchemical ampule bolts). Thrown weapons created by the bracer are treated as the original item for all effects.  
+
+---
+
+## Construction
+**Requirements:** Craft Wondrous Item, *telekinesis*, *magic weapon*, *secret chest*  
+**Cost:** 5,000 gp  
+
+---
+
+### Lore
+Abner developed the prototype after meeting a roguish planar traveler named **Jarlaxle** who boasted of similar gear.  
+Bebren’s refinements stabilized the retrieval matrix, making the design safe for Continuity use.  
+The result became a prized issue for **Division 03 Alchemical Operatives**, pairing perfectly with the *Throw Anything* feat and hybrid weapon builds.
+
+> *“Why waste a good blade on gravity?”* — Ka’en  
+
+---
 
 *End of current catalog excerpt.*
