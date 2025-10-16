@@ -5,8 +5,8 @@
 ## Orientation
 - [Home](https://github.com/bbraun86/Aetheria/wiki/Home)
 - [The Continuum](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
-- [Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview)
-- [The Pantheon](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria)
+- [Aetheria](https://github.com/bbraun86/Aetheria/wiki/Overview)
+- [The Pantheon](https://github.com/bbraun86/Aetheria/wiki/Religions/PantheonOfAetheria)
 
 ---
 
@@ -19,10 +19,10 @@
 ---
 
 ## Lore & Worlds
-- [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview)
-- [Volaria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Continents/Volaria)
-- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Races/Myth-of-the-Created)
-- [Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria)
+- [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Overview)
+- [Volaria](https://github.com/bbraun86/Aetheria/wiki/Continents/Volaria)
+- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Myth-of-the-Created)
+- [Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wikiPantheonOfAetheria)
 
 ---
 
