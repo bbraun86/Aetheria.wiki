@@ -93,7 +93,7 @@ The Continuity calls it a *containment frontier*; its people simply call it *hom
 ---
 
 ### See Also
-- [Lightspire](Lightspire)
-- [Created Lands](CreatedLands)
-- [Organizations and Races](OrganizationsAndRaces)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Lightspire](https://github.com/bbraun86/Aetheria/wiki/Lightspire)
+- [Created Lands](https://github.com/bbraun86/Aetheria/wiki/CreatedLands)
+- [Organizations and Races](https://github.com/bbraun86/Aetheria/wiki/OrganizationsAndRaces)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

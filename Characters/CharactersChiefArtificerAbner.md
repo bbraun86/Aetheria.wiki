@@ -38,7 +38,7 @@ He rarely appears in person, preferring to project through artifacts, orbs, or d
 
 ---
 
-### See Also
-- [Chief Artificer Abner](Characters/ChiefArtificerAbner)
-- [Continuity Doctrine](../Lore/Continuum/ContinuityDoctrine)
-- [Elemental Fusion Crafting Mastery](../Systems/ElementalBinding)
+-### See Also
+- [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)
+ - [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
+ - [Elemental Fusion Crafting Mastery](https://github.com/bbraun86/Aetheria/wiki/ElementalBinding)

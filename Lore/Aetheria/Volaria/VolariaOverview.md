@@ -49,8 +49,8 @@ The forests whisper like memory, and the rivers flow with water that sometimes f
 ---
 
 ### See Also
-- [Created Lands](CreatedLands)
-- [Everhaven Port](EverhavenPort)
-- [Whispering Glade](WhisperingGlade)
-- [History of Volaria](VolariaHistory)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Created Lands](https://github.com/bbraun86/Aetheria/wiki/CreatedLands)
+- [Everhaven Port](https://github.com/bbraun86/Aetheria/wiki/EverhavenPort)
+- [Whispering Glade](https://github.com/bbraun86/Aetheria/wiki/WhisperingGlade)
+- [History of Volaria](https://github.com/bbraun86/Aetheria/wiki/VolariaHistory)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

@@ -40,11 +40,11 @@ You’ll carry the weight of a world.
 
 | Section | Description |
 |----------|-------------|
-| [**The Continuum**](./The-Continuum/ContinuityDoctrine.md) | The organization that guards the Flow between worlds. Learn its principles, directives, and the truth about Bebren. |
-| [**Aetheria**](./Lore/Aetheria/Overview.md) | The world at the center of the storm — balanced, stable, and vital to the Continuum’s survival. |
-| [**The Pantheon**](./Lore/Aetheria/Religions/PantheonOfAetheria.md) | The divine architecture maintaining balance within Aetheria — and the echoes that reach beyond it. |
-| [**Characters & Agents**](./Characters) | Records of those who have walked these paths: heroes, artificers, scholars, and the few who remember. |
-| [**Items of Continuity**](./Items/Bebren's-Custom-Items.md) | Relics forged through elemental fusion — living bonds between mortal and spirit. |
+| [**The Continuum**](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md) | The organization that guards the Flow between worlds. Learn its principles, directives, and the truth about Bebren. |
+| [**Aetheria**](https://github.com/bbraun86/Aetheria/wiki/Overview.md) | The world at the center of the storm — balanced, stable, and vital to the Continuum’s survival. |
+| [**The Pantheon**](https://github.com/bbraun86/Aetheria/wiki/PantheonOfAetheria.md) | The divine architecture maintaining balance within Aetheria — and the echoes that reach beyond it. |
+| [**Characters & Agents**](https://github.com/bbraun86/Aetheria/wiki/Characters) | Records of those who have walked these paths: heroes, artificers, scholars, and the few who remember. |
+| [**Items of Continuity**](https://github.com/bbraun86/Aetheria/wiki/Items/Bebren's-Custom-Items.md) | Relics forged through elemental fusion — living bonds between mortal and spirit. |
 
 ---
 

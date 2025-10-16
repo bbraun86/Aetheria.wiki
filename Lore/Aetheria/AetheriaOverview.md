@@ -14,9 +14,9 @@ Division 00 classifies it as a **stable prime layer**, self-sustaining and chron
 ---
 
 ### Key Files
-- [Continents of Aetheria](Continents)
-- [Cultural Tapestry](CulturalTapestry)
-- [Magic and Mysteries](MagicAndMysteries)
+- [Continents of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Continents)
+- [Cultural Tapestry](https://github.com/bbraun86/Aetheria/wiki/CulturalTapestry)
+- [Magic and Mysteries](https://github.com/bbraun86/Aetheria/wiki/MagicAndMysteries)
 
 ---
 

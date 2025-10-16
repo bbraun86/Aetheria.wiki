@@ -65,10 +65,10 @@ Symptoms include:
 ---
 
 ## Related Documentation
-- [Elemental Fusion Crafting Mastery](./ElementalBinding.md)  
-- [Continuity Doctrine](./ContinuityDoctrine.md)  
-- [Chief Artificer Abner](../Characters/ChiefArtificerAbner.md)  
-- [Codex of Continuity: Registered Artifacts](../Items)
+- [Elemental Fusion Crafting Mastery](https://github.com/bbraun86/Aetheria/wiki/ElementalBinding.md)  
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md)  
+- [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)  
+- [Codex of Continuity: Registered Artifacts](https://github.com/bbraun86/Aetheria/wiki/Items)
 
 ---
 

@@ -20,5 +20,5 @@ Removes all penalties caused by **bright light or sunlight** for light-sensitive
 ---
 
 ### ⧫ Archivist’s Commentary
-These items demonstrate early refinements of Bebren’s **Elemental and Energetic Inversion Theories** — precursors to full **Elemental Binding** (see: `/Systems/ElementalBinding.md`).  
+These items demonstrate early refinements of Bebren’s **Elemental and Energetic Inversion Theories** — precursors to full **Elemental Binding** (see: `https://github.com/bbraun86/Aetheria/wiki/ElementalBinding`).
 Each artifact channels or repurposes existing planar energies rather than generating its own, allowing compatibility with the Continuity Web’s stabilizing matrices.

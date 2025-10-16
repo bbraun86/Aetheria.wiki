@@ -83,6 +83,6 @@ Once a member of the Brelish Military (Eberron) special forces, Ka’en was part
 ---
 
 ### See Also
-- [Claire](Characters/Claire)
-- [Chief Artificer Abner](Characters/ChiefArtificerAbner)
-- [Continuity Doctrine](../Lore/Continuum/ContinuityDoctrine)
+- [Claire](https://github.com/bbraun86/Aetheria/wiki/Claire)
+- [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

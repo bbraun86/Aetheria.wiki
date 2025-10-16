@@ -145,10 +145,10 @@ Every Bebren, every Agent, every fused crystal hums with the same truth:
 ---
 
 ## See Also
-- [Continuity Doctrine](./ContinuityDoctrine.md)
-- [Continuity Engineering Directive](./ContinuityEngineeringDirective.md)
-- [Elemental Binding & Fusion](./Elemental-Binding.md)
-- [Continuum Hub (“Drinks for All”)](./TheContinuumHub.md)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md)
+- [Continuity Engineering Directive](https://github.com/bbraun86/Aetheria/wiki/ContinuityEngineeringDirective.md)
+- [Elemental Binding & Fusion](https://github.com/bbraun86/Aetheria/wiki/Elemental-Binding.md)
+- [Continuum Hub (“Drinks for All”)](https://github.com/bbraun86/Aetheria/wiki/TheContinuumHub.md)
 
 ---
 

@@ -68,7 +68,7 @@ Even the Continuity watches from afar, uncertain whether to interfere or simply 
 ---
 
 ### See Also
-- [Volaria Overview](VolariaOverview)
-- [Organizations and Races](OrganizationsAndRaces)
-- [History of Volaria](VolariaHistory)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Volaria Overview](https://github.com/bbraun86/Aetheria/wiki/VolariaOverview)
+- [Organizations and Races](https://github.com/bbraun86/Aetheria/wiki/OrganizationsAndRaces)
+- [History of Volaria](https://github.com/bbraun86/Aetheria/wiki/VolariaHistory)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

@@ -85,7 +85,7 @@ Here, unity is not an ideal — it is daily practice, sung softly against the no
 ---
 
 ### See Also
-- [Everhaven Port](EverhavenPort)
-- [Volaria Overview](VolariaOverview)
-- [Trolglen](Trolglen)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Everhaven Port](https://github.com/bbraun86/Aetheria/wiki/EverhavenPort)
+- [Volaria Overview](https://github.com/bbraun86/Aetheria/wiki/VolariaOverview)
+- [Trolglen](https://github.com/bbraun86/Aetheria/wiki/Trolglen)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

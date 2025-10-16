@@ -65,8 +65,8 @@ home = textwrap.dedent("""\
 
     ## Quick Links
     - [Lore Overview](Lore/Aetheria/AetheriaOverview)
-    - [Continuity Doctrine](Lore/Continuum/ContinuityDoctrine)
-    - [Elemental Fusion Crafting Mastery](Lore/Continuum/ElementalBinding)
+    - [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
+    - [Elemental Fusion Crafting Mastery](https://github.com/bbraun86/Aetheria/wiki/ElementalBinding)
     - [Codex of Artifacts](Items/Wondrous/AntigravityGloves)
 
     > *“Continuity is the soul’s gravity. Lose it, and we all fall.” — Bebren of Continuity*
@@ -82,13 +82,13 @@ sidebar = textwrap.dedent("""\
     - [Continuity Doctrine](Lore/Continuum/ContinuityDoctrine)
 
     ## ⚙️ Systems
-    - [Elemental Fusion Crafting Mastery](Systems/ElementalBinding)
+    - [Elemental Fusion Crafting Mastery](https://github.com/bbraun86/Aetheria/wiki/ElementalBinding)
 
     ## 🧙 Characters
     - [Bebren](Characters/Bebren)
     - [Claire](Characters/Claire)
     - [Ka’en](Characters/Kaen)
-    - [Chief Artificer Abner](Characters/ChiefArtificerAbner)
+    - [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)
 
     ## ⚔️ Items
     - [Antigravity Gloves](Items/Wondrous/AntigravityGloves)

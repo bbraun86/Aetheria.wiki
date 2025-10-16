@@ -3,33 +3,33 @@
 ---
 
 ## Orientation
-- [Home](./Home.md)
-- [The Continuum](./The-Continuum/ContinuityDoctrine.md)
-- [Aetheria](./Lore/Aetheria/Overview.md)
-- [The Pantheon](./Lore/Aetheria/Religions/PantheonOfAetheria.md)
+- [Home](https://github.com/bbraun86/Aetheria/wiki/Home.md)
+- [The Continuum](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/ContinuityDoctrine.md)
+- [Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview.md)
+- [The Pantheon](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria.md)
 
 ---
 
 ## Divisions
-- [Continuity Doctrine](./The-Continuum/ContinuityDoctrine.md)
-- [Engineering Directive](./The-Continuum/ContinuityEngineeringDirective.md)
-- [Elemental Binding](./The-Continuum/Elemental-Binding.md)
-- [The Continuum Hub](./The-Continuum/TheContinuumHub.md)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/ContinuityDoctrine.md)
+- [Engineering Directive](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/ContinuityEngineeringDirective.md)
+- [Elemental Binding](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/Elemental-Binding.md)
+- [The Continuum Hub](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/TheContinuumHub.md)
 
 ---
 
 ## Lore & Worlds
-- [Aetheria Overview](./Lore/Aetheria/Overview.md)
-- [Volaria](./Lore/Aetheria/Continents/Volaria.md)
-- [Myth of the Created](./Lore/Aetheria/Races/Myth-of-the-Created.md)
-- [Pantheon of Aetheria](./Lore/Aetheria/Religions/PantheonOfAetheria.md)
+- [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview.md)
+- [Volaria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Continents/Volaria.md)
+- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Races/Myth-of-the-Created.md)
+- [Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria.md)
 
 ---
 
 ## Field Records
-- [Characters](./Characters)
-- [Items & Artifacts](./Items)
-- [Divisions & Agents](./Divisions)
+- [Characters](https://github.com/bbraun86/Aetheria/wiki/Characters)
+- [Items & Artifacts](https://github.com/bbraun86/Aetheria/wiki/Items)
+- [Divisions & Agents](https://github.com/bbraun86/Aetheria/wiki/Divisions)
 
 ---
 

@@ -79,7 +79,7 @@ For Division 00, it remains a study in adaptation — and a reminder that not al
 ---
 
 ### See Also
-- [Whispering Glade](WhisperingGlade)
-- [Everhaven Port](EverhavenPort)
-- [Volaria Overview](VolariaOverview)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Whispering Glade](https://github.com/bbraun86/Aetheria/wiki/WhisperingGlade)
+- [Everhaven Port](https://github.com/bbraun86/Aetheria/wiki/EverhavenPort)
+- [Volaria Overview](https://github.com/bbraun86/Aetheria/wiki/VolariaOverview)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

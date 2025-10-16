@@ -100,7 +100,7 @@ Continuity policy dictates observation, not interference; their actions are to b
 ---
 
 ### See Also
-- [Created Lands](CreatedLands)
-- [Last Haven](LastHaven)
-- [History of Volaria](VolariaHistory)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
+- [Created Lands](https://github.com/bbraun86/Aetheria/wiki/CreatedLands)
+- [Last Haven](https://github.com/bbraun86/Aetheria/wiki/LastHaven)
+- [History of Volaria](https://github.com/bbraun86/Aetheria/wiki/VolariaHistory)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)

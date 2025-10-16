@@ -97,7 +97,7 @@ Thus far, equilibrium persists — fragile, artificial, and undeniably alive.
 > Further reference to symbol *redacted* prohibited under Directive SILEX.
 
 ### See Also
-- [Created Lands](CreatedLands)
-- [Organizations and Races](OrganizationsAndRaces)
-- [Continuity Doctrine](../../Continuum/ContinuityDoctrine)
-- [Volaria Overview](VolariaOverview)
+- [Created Lands](https://github.com/bbraun86/Aetheria/wiki/CreatedLands)
+- [Organizations and Races](https://github.com/bbraun86/Aetheria/wiki/OrganizationsAndRaces)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
+- [Volaria Overview](https://github.com/bbraun86/Aetheria/wiki/VolariaOverview)

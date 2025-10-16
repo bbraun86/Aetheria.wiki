@@ -83,7 +83,7 @@ Themn’s final note:
 ---
 
 ## See Also
-- [Myth of the Created](../Races/Myth-of-the-Created.md)
-- [Volaria Overview](./Volaria.md)
-- [Last Haven](./LastHaven.md)
-- [Continuity Doctrine](../../The-Continuum/ContinuityDoctrine.md)
+- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Myth-of-the-Created.md)
+- [Volaria Overview](https://github.com/bbraun86/Aetheria/wiki/Volaria.md)
+- [Last Haven](https://github.com/bbraun86/Aetheria/wiki/LastHaven.md)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md)
