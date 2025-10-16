@@ -3,26 +3,26 @@
 ---
 
 ## Orientation
-- [Home](https://github.com/bbraun86/Aetheria/wiki/Home.md)
-- [The Continuum](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md)
-- [Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview.md)
-- [The Pantheon](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria.md)
+- [Home](https://github.com/bbraun86/Aetheria/wiki/Home)
+- [The Continuum](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
+- [Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview)
+- [The Pantheon](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria)
 
 ---
 
 ## Divisions
-- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine.md)
-- [Engineering Directive](https://github.com/bbraun86/Aetheria/wiki/ContinuityEngineeringDirective.md)
-- [Elemental Binding](https://github.com/bbraun86/Aetheria/wiki/Elemental-Binding.md)
-- [The Continuum Hub](https://github.com/bbraun86/Aetheria/wiki/TheContinuumHub.md)
+- [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
+- [Engineering Directive](https://github.com/bbraun86/Aetheria/wiki/ContinuityEngineeringDirective)
+- [Elemental Binding](https://github.com/bbraun86/Aetheria/wiki/Elemental-Binding)
+- [The Continuum Hub](https://github.com/bbraun86/Aetheria/wiki/TheContinuumHub)
 
 ---
 
 ## Lore & Worlds
-- [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview.md)
-- [Volaria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Continents/Volaria.md)
-- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Races/Myth-of-the-Created.md)
-- [Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria.md)
+- [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview)
+- [Volaria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Continents/Volaria)
+- [Myth of the Created](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Races/Myth-of-the-Created)
+- [Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria)
 
 ---
 
