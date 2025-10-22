@@ -8,81 +8,108 @@
 **Origin:** Breland, Eberron  
 **Alignment:** Neutral Good  
 **Companion:** Claire, Avatar of the Broken Light  
-**Status:** Active Field Agent
+**Status:** Active Field Agent  
 
 ---
 
-## **Defense**
+## 🛡️ Defense
 
-| Attribute | Value                         |
-| --------- | ----------------------------- |
-| **AC**    | 16 (touch 13, flat-footed 14) |
-| **HP**    | 9 (1d8+1)                     |
-| **Fort**  | +2                            |
-| **Ref**   | +6                            |
-| **Will**  | +0                            |
+| Attribute | Value |
+|------------|--------|
+| **AC** | 17 (touch 14, flat-footed 13) |
+| **HP** | 18 (2d8+2) |
+| **Fort** | +3 |
+| **Ref** | +7 |
+| **Will** | +2 |
 
----
-
-## **Offense**
-
-| Action      | Details                                                                                                     |
-| ----------- | ----------------------------------------------------------------------------------------------------------- |
-| **Speed**   | 30 ft.                                                                                                      |
-| **Melee**   | Longsword +3 (1d8+1 slashing)                                                                               |
-| **Ranged**  | Longbow +5 (1d8 piercing, 120 ft.)                                                                          |
-| **Bombs**   | +5 touch (1d6+4 fire, 20-ft. incr., DC 15), 5/day                                                           |
-| **Tactics** | Uses bombs to weaken enemies before engaging in close combat. Prioritizes precision and ambush positioning. |
+*Mutagen (Dex):* +4 Dex, +2 natural armor, –2 Wis (10 min, 1/day)  
+*Favored Enemy (Aberration +2):* applies to attack and damage rolls.
 
 ---
 
-## **Statistics**
+## ⚔️ Offense
 
-| Stat                  | Value   |
-| --------------------- | ------- |
-| **Str**               | 12      |
-| **Dex**               | 18      |
-| **Con**               | 8       |
-| **Int**               | 18      |
-| **Wis**               | 10      |
-| **Cha**               | 8       |
-| **Base Attack Bonus** | +1      |
-| **CMB/CMD**           | +2 / 15 |
-
-**Feats:** Point-Blank Shot, Throw Anything, Brew Potion, Scribe Scroll\
-**Skills:** Acrobatics +5, Disable Device +8, Knowledge (Arcana) +8, Perception +6, Stealth +8, Survival +4\
-**Special Abilities:** Mutagen (Dex +4, AC +2, Wis –2), Trapfinding, Favored Enemy (Aberration +2), Alchemy (Extracts 2/day), Bombs (5/day), Wild Empathy +0
+| Action | Details |
+|--------|----------|
+| **Speed** | 30 ft. |
+| **Melee** | Dagger +5 (1d4+1, 19–20/x2) |
+| **Ranged** | Light Crossbow +6 (1d6 piercing, 80 ft.; +1 within 30 ft. PBS) |
+| **Bombs** | +6 touch (1d6+4 fire, 20-ft. range inc., DC 15 Reflex half), 6/day |
+| **Tactics** | Opens combat with bombs or traps, leveraging positioning and stealth. Prefers precision over brute force. |
 
 ---
 
-## **Ability Scores**
+## 🎯 Feats & Skills
 
-| Stat | Base | Racial Adj. | Final  |
-| ---- | ---- | ----------- | ------ |
-| STR  | 12   | —           | 12     |
-| DEX  | 16   | +2          | **18** |
-| CON  | 10   | -2          | **8**  |
-| INT  | 16   | +2          | **18** |
-| WIS  | 14   | —           | **10** |
-| CHA  | 8    | —           | **8**  |
+**Feats:** Point-Blank Shot, Precise Shot, Throw Anything, Brew Potion, Scribe Scroll  
+
+**Skills:**  
+Acrobatics +6 · Disable Device +9 · Knowledge (Arcana) +9 · Perception +7 · Stealth +9 · Survival +5  
 
 ---
 
-## **Class Features & Traits**
+## ⚗️ Special Abilities
 
-- **Ranger:** Track, Wild Empathy, Favored Enemy (Aberration +2)
-- **Trap Breaker Alchemist:** Trapfinding, Alchemy, Bombs (5/day, 1d6 +4, DC 15), Mutagen (+2 Nat Armor, +4 Dex, –2 Wis, 10 min 1/day), Extracts (2/day), Throw Anything, Brew Potion
-- **Racial Traits:** Low-Light Vision, Elven Immunities (+2 vs enchantments, immune to sleep), Keen Senses (+2 Perception), Weapon Familiarity (longsword, rapier, longbow, shortbow)
-
----
-
-## **Background**
-
-Once a member of the Brelish Military (Eberron) special forces, Ka’en was part of the Rough Riders who defeated the Lord of Blades—he humbly claims his arrow struck the killing blow. Known for stealth and tactical mastery, he later trained the next generation of operatives before vanishing through one of Bebren’s planar doors. Now, memories fractured, he navigates the asylum’s nightmare corridors with the instincts of a hunter.
+- **Trapfinding (+1):** +1 Perception and Disable Device vs. traps.  
+- **Favored Enemy (Aberration +2):** +2 attack/damage; +2 Bluff, Sense Motive, Perception, Survival vs. aberrations.  
+- **Alchemy:** 2 extracts/day (CL 2).  
+- **Bombs:** 6/day, 1d6+Int fire, DC 15 Reflex half.  
+- **Mutagen (Dex):** +4 Dex, +2 natural armor, –2 Wis, 10 min.  
+- **Discovery (Aetheric Bomb):** Adds +1d4 force damage + planar disruption once/day.
 
 ---
 
-### See Also
-- [Claire](https://github.com/bbraun86/Aetheria/wiki/Claire)
-- [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)
+## 🧪 Formulae List
+
+**Level 1 Extracts:**  
+*Blend*, *Identify*, *Expeditious Retreat*, *Cure Light Wounds*, *Heightened Awareness*, *Shield*, *Targeted Bomb Admixture*
+
+---
+
+## 📊 Statistics
+
+| Stat | Score | Mod |
+|------|--------|-----|
+| **Str** | 12 | +1 |
+| **Dex** | 18 | +4 |
+| **Con** | 8 | –1 |
+| **Int** | 18 | +4 |
+| **Wis** | 14 | +2 |
+| **Cha** | 8 | –1 |
+| **BAB** | +2 |
+| **CMB/CMD** | +3 / 17 |
+
+**Saves:** Fort +3 · Ref +7 · Will +2  
+
+---
+
+## 🎒 Gear
+
+| Category | Items |
+|-----------|-------|
+| **Weapons** | Light crossbow (20 bolts), dagger |
+| **Armor/Clothing** | Reinforced travel coat (+2 AC), cloak, belts |
+| **Tools** | Rope (50 ft), torches ×4, flint & steel, rations (3 days), waterskin |
+| **Alchemy** | 5 vials, reagents ×2, potion belt (empty), leather satchel (+1 reload efficiency) |
+| **Artifacts** | Data Crystals ×2, Emergency Clarity Dose (1 min immunity to confusion/illusion, 1d2 Wis dmg), Alchemic Resonator Lens (doubles force die 1/day) |
+| **Currency** | 12 silver crescents, 7 copper hexes |
+| **Potions** | *Cure Light Wounds* ×1, *Continuity Tonic* (1d8+3 HP + remove fatigue/confusion) |
+| **Experimental Gear** | Aetheric Inversion Shards (2), Neural Antitoxin (1), Phase Stabilizer (2), Luminal Distillate (1), Memory Cylinder (“Echo Integration: Final Attempt”), Arcane Focus Crystal (+1 DC vs Null), Mirror-Dust (“Shatter Illusion” augment), Aetheric Polarizer (artifact-tier focus, +2 to realignment vs Null). |
+
+---
+
+## 🧭 Background
+
+Once a member of Breland’s Dread Commandos, Ka’en earned his moniker *“Quieter than a Leaf on the Wind.”*  
+He led the Rough Riders during the assault on the Lord of Blades’ citadel, delivering the fateful shot that ended the warforged tyrant.  
+Following the victory, Ka’en vanished through one of Bebren’s planar gates.
+
+Now an agent of Continuity Division 00, Ka’en fuses soldier’s precision with alchemical insight.  
+In his hands, science and faith converge — each strike another note in the harmony of survival.
+
+---
+
+### 🔗 See Also
+- [Claire, Avatar of the Broken Light](https://github.com/bbraun86/Aetheria/wiki/Claire)  
+- [Chief Artificer Abner](https://github.com/bbraun86/Aetheria/wiki/CharactersChiefArtificerAbner)  
 - [Continuity Doctrine](https://github.com/bbraun86/Aetheria/wiki/ContinuityDoctrine)
