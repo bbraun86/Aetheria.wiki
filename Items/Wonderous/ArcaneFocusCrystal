@@ -1,0 +1,56 @@
+---
+title: Arcane Focus Crystal
+type: Wondrous Item
+classification: Spell Component | Resonance Amplifier
+status: Active
+source: Bebren’s Field Kit — Echo Fragment Series
+division: 00 (Aetheria Branch)
+---
+
+# Arcane Focus Crystal
+**Continuity Record:** AE-INV-14  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Spell Component | Resonance Amplifier  
+
+---
+
+> *“Truth isn’t brighter through a lens — just sharper.”*  
+> — Ka’en, Field Log AE-SA-03  
+
+---
+
+## Description
+A shard of blue-white Kyber glass fitted with a brass focusing ring.  
+When grasped during spellcasting, the crystal vibrates, aligning itself to the wielder’s emotional frequency.  
+It can channel Aetheric resonance directly into spell structure, amplifying effects against chaotic or Null entities.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Moderate Evocation |
+| **CL** | 8th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 1,200 gp |
+| **Effect** | Grants +1 DC to spells targeting aberrations, constructs, or Null entities. Once/day: treat a single spell as empowered (as *Empower Spell* feat) without slot adjustment. |
+| **Continuity Usage Classification** | **Standard — Spell Amplification & Calibration** |
+
+---
+
+## Lore
+Recovered from a shattered Gate lattice, the Focus Crystal retains traces of Bebren’s earliest Continuity harmonics.  
+Ka’en modified one into a combat amplifier, pairing it with the Alchemic Resonator Lens for enhanced precision during field operations.
+
+---
+
+### See Also
+- [Alchemic Resonator Lens](./AlchemicResonatorLens.md)
+- [Aetheric Polarizer](./AethericPolarizer.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Spell Amplifier  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

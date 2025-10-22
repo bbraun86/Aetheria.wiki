@@ -1,0 +1,55 @@
+---
+title: Phase Stabilizer
+type: Wondrous Item (Consumable)
+classification: Planar Field Tool | Dimensional Anchor
+status: Active
+source: Abner’s Resonance Calibration Suite
+division: 00 (Aetheria Branch)
+---
+
+# Phase Stabilizer
+**Continuity Record:** AE-INV-11  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Planar Field Tool | Dimensional Anchor  
+
+---
+
+> *“We lost too many agents chasing echoes that never stopped running.”*  
+> — Chief Artificer Abner  
+
+---
+
+## Description
+Compact glass vials filled with silver vapor that solidifies briefly upon exposure to air.  
+When released, the stabilizer creates a momentary lattice of harmonic energy that resists teleportation, phase shifts, and planar tears.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Moderate Abjuration |
+| **CL** | 8th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 650 gp |
+| **Effect** | When smashed or injected: Grants +2 vs. *teleportation*, *blink*, *etherealness*, and similar effects for 1 hour. Can be deployed in an area (10-ft radius) to suppress teleportation attempts (CL 8). |
+| **Continuity Usage Classification** | **Standard Issue — Continuity Engineering Division** |
+
+---
+
+## Lore
+Originally devised to protect the Continuum Hub’s entry doors, Phase Stabilizers soon became essential for all field teams.  
+Their design mirrors Abner’s concept of “localized truth,” anchoring reality around the user’s perception.
+
+---
+
+### See Also
+- [Aetheric Inversion Shards](./AethericInversionShards.md)
+- [Aetheric Polarizer](./AethericPolarizer.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Dimensional Anchor  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

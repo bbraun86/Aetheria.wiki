@@ -1,0 +1,55 @@
+---
+title: Continuity Tonic
+type: Potion
+classification: Medical Compound | Dimensional Stabilizer
+status: Active
+source: Ka’en’s Field Notes
+division: 00 (Aetheria Branch)
+---
+
+# Continuity Tonic
+**Continuity Record:** AE-INV-08  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Medical Compound | Dimensional Stabilizer  
+
+---
+
+> *“You can’t heal a wound in the flesh if the soul is still bleeding through.”*  
+> — Bebren of Continuity  
+
+---
+
+## Description
+A silver-blue elixir that flickers faintly like bottled lightning.  
+Used by Continuity field operatives to recover from the physiological stress of planar travel and dreamstate resonance.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Moderate Conjuration (Healing) |
+| **CL** | 5th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 350 gp |
+| **Effect** | Restores 1d8+3 HP, removes one of: *fatigue*, *confusion*, or *fear*. 50% chance to grant +1 morale bonus on Will saves for 10 minutes. |
+| **Continuity Usage Classification** | **Standard Issue — Medical & Recovery Division** |
+
+---
+
+## Lore
+Formulated from the combined studies of Ka’en and Claire following the first Asylum mission.  
+The Continuity Tonic represents their effort to fuse alchemical science and divine will into a single restorative medium.
+
+---
+
+### See Also
+- [Neural Antitoxin](./NeuralAntitoxin.md)
+- [Luminal Distillate](./LuminalDistillate.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Medical Compound  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

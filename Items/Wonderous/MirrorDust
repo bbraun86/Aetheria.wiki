@@ -1,0 +1,56 @@
+---
+title: Mirror-Dust (“Shatter Illusion”)
+type: Alchemical Reagent
+classification: Field Augment | Illusion Disruptor
+status: Active
+source: Ka’en’s Personal Formulae — Dream Asylum Salvage
+division: 00 (Aetheria Branch)
+---
+
+# Mirror-Dust (“Shatter Illusion”)
+**Continuity Record:** AE-INV-15  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Field Augment | Illusion Disruptor  
+
+---
+
+> *“Even lies cast shadows — you just have to break the glass to see them.”*  
+> — Ka’en, Alchemical Log  
+
+---
+
+## Description
+Fine, silvery dust gathered from the shattered mirrors of the Dream Asylum’s illusion chambers.  
+When mixed into an explosive reagent or scattered by hand, it distorts reflected light and dispels nearby false images.  
+In Continuity terminology, it “decoheres false probability patterns.”
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Faint Abjuration |
+| **CL** | 5th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 250 gp |
+| **Effect** | Added to a bomb or spell: cancels *invisibility* and *mirror image* effects in 10-ft burst for 1 round (Reflex DC 15 negates). Non-damaging to structures. |
+| **Continuity Usage Classification** | **Common — Field Agents / Alchemical Units** |
+
+---
+
+## Lore
+Ka’en discovered the effect by accident when residue from a shattered mirror was caught in an Aetheric blast.  
+Continuity analysts later classified it as a controlled *illusion phase collapse*, useful against Null reflections and mental projections.
+
+---
+
+### See Also
+- [Mirror-Glass Shard](./MirrorGlassShard.md)
+- [Aetheric Inversion Shards](./AethericInversionShards.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Alchemical Reagent  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

@@ -1,0 +1,55 @@
+---
+title: Focus Gloves
+type: Wondrous Item
+classification: Division Equipment | Channeling Stabilizer
+status: Active
+source: Abner Field Manual
+division: 00 (Aetheria Branch)
+---
+
+# Focus Gloves
+**Continuity Record:** AE-INV-02  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Division Equipment | Channeling Stabilizer  
+
+---
+
+> *“Faith or science, both are waves — the gloves just keep them from crashing.”*  
+> — Chief Artificer Abner  
+
+---
+
+## Description
+Fine gloves traced with silver threads that glow in rhythm with the wearer’s pulse.  
+They stabilize magical resonance, allowing for greater precision when channeling divine or arcane energy, especially within planar distortion zones.  
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Moderate Abjuration |
+| **CL** | 7th |
+| **Slot** | Hands |
+| **Weight** | 1 lb |
+| **Price** | 4,000 gp |
+| **Effect** | +2 competence bonus to Spellcraft & Concentration checks; +2 circumstance vs. Illusion effects; once/day, treat a failed Concentration check as success (declare before result). |
+| **Continuity Usage Classification** | **Standard Issue — Research & Channeling Stabilization** |
+
+---
+
+## Lore
+Commissioned by **Chief Artificer Abner** after repeated magical backlash incidents during the Dream Asylum operations.  
+The gloves adjust dynamically to their wearer’s resonance pattern within 48 hours of use, syncing with their Continuity signature.
+
+---
+
+### See Also
+- [Continuity Armor Plating](./ContinuityArmorPlating.md)
+- [Amulet of Continuity](./AmuletOfContinuity.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Channeling Device  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

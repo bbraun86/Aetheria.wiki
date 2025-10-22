@@ -1,0 +1,58 @@
+---
+title: Aetheric Polarizer
+type: Wondrous Item
+classification: Artifact | Continuity Calibration Device
+status: Active
+source: Bebren’s Laboratory — Final Continuity Revision
+division: 00 (Aetheria Branch)
+---
+
+# Aetheric Polarizer
+**Continuity Record:** AE-INV-16  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Artifact | Continuity Calibration Device  
+
+---
+
+> *“You don’t fix reality. You remind it what it’s supposed to sound like.”*  
+> — Bebren of Continuity  
+
+---
+
+## Description
+A brass-and-crystal device resembling a compass with no needle.  
+Instead, its center contains a floating Kyber sphere suspended in liquid light that spins according to local resonance fields.  
+When activated, it harmonizes divergent planar energies, restoring the Aetheric frequency to baseline — the Continuum’s equivalent of “true north.”
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Strong Abjuration & Transmutation |
+| **CL** | 12th |
+| **Slot** | — |
+| **Weight** | 2 lbs |
+| **Price** | 15,000 gp |
+| **Effect** | Once/day: re-align planar instability or Null anomaly. Acts as *greater dispel magic* + *plane shift* stabilization check (+2 competence to related rolls). Within a Continuity Gate, grants +2 to all resonance checks for 1 hour. |
+| **Continuity Usage Classification** | **Artifact-Tier — Authorized Prime Agents Only** |
+
+---
+
+## Lore
+The **Aetheric Polarizer** is believed to be the prototype core that inspired the entire Continuity lattice.  
+Its calibration tones form the root harmonic of all Continuum Anchors.  
+Ka’en and Claire used a refined version to realign the Thalassos Gate during the early Asylum operations.
+
+---
+
+### See Also
+- [Aetheric Inversion Shards](./AethericInversionShards.md)
+- [Amulet of Continuity](./AmuletOfContinuity.md)
+- [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Continuity Anchor Device  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

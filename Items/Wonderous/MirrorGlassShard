@@ -1,0 +1,56 @@
+---
+title: Mirror-Glass Shard
+type: Wondrous Item
+classification: Artifact | Reflective Field Generator
+status: Recovered
+source: Dream Asylum Salvage Operation
+division: 00 (Aetheria Branch)
+---
+
+# Mirror-Glass Shard
+**Continuity Record:** AE-INV-03  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Artifact | Reflective Field Generator  
+
+---
+
+> *“Each reflection is a memory of who we were — or who we refused to be.”*  
+> — Claire, post-reintegration  
+
+---
+
+## Description
+A palm-sized shard of mirrored glass, faintly humming with residual resonance from the Dream Asylum’s shattered node.  
+It reveals flickers of alternate realities when held against moonlight or psychic illumination.  
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Strong Abjuration |
+| **CL** | 10th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 7,500 gp |
+| **Effect** | Once/day as immediate action, reflect a ray, gaze, or line effect back to its source (opposed CL check). After three reflections, shard shatters and creates a 1-round illusory duplicate (20% miss chance). |
+| **Continuity Usage Classification** | **Restricted — Artifact-tier, One-of-a-kind Defensive Relic** |
+
+---
+
+## Lore
+Recovered during the final Asylum cleanup.  
+The Mirror-Glass Shard is believed to be part of the Continuity Core’s psychic defense lattice.  
+When gazed upon, it sometimes shows the viewer their reflection speaking back.
+
+---
+
+### See Also
+- [Mirror Dust](./MirrorDust.md)
+- [Memory Cylinder](./MemoryCylinder.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Reflective Ward  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

@@ -1,0 +1,58 @@
+---
+title: Memory Cylinder
+type: Wondrous Item
+classification: Archive Construct | Resonance Recorder
+status: Active
+source: Continuity Laboratory Archive — “Echo Integration: Final Attempt”
+division: 00 (Aetheria Branch)
+---
+
+# Memory Cylinder
+**Continuity Record:** AE-INV-13  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Archive Construct | Resonance Recorder  
+
+---
+
+> *“Memories are not facts — they’re frequencies that refuse to fade.”*  
+> — Bebren, *Continuity Archive Entry Δ-731*  
+
+---
+
+## Description
+Smooth glass cylinder etched with rotating sigils that pulse faintly when touched.  
+Each one houses fragments of thought, vision, and emotion — compressed into harmonic sound and light waves.  
+To activate a Memory Cylinder safely, the user must synchronize with the Continuity Amulet or a Kyber interface lens.
+
+The red-white cylinder labeled **“Echo Integration: Final Attempt”** contains one of Bebren’s last logs before his lattice assimilation.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Moderate Divination |
+| **CL** | 10th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 2,000 gp |
+| **Effect** | When connected to a Continuity Interface (Amulet or Lens), projects a 3-minute holographic playback of recorded memory. Insight grants +2 morale bonus on Knowledge checks for 1 hour. Unsafe activation may trigger *confusion* (Will DC 15). |
+| **Continuity Usage Classification** | **Restricted — Division Archive Personnel Only** |
+
+---
+
+## Lore
+During the Asylum Collapse, Bebren encoded his consciousness fragments into these cylinders, ensuring survival beyond physical form.  
+Each contains part of the Continuity Doctrine, though some are corrupted, repeating only laughter or static.
+
+---
+
+### See Also
+- [Data Crystals](./DataCrystals.md)
+- [Amulet of Continuity](./AmuletOfContinuity.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Memory Archive  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

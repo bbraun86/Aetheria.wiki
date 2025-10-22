@@ -1,0 +1,56 @@
+---
+title: Aetheric Inversion Shards
+type: Wondrous Item (Consumable)
+classification: Experimental Stabilizer | Resonance Disruptor
+status: Active
+source: Continuity Field Laboratory – Project Reversal
+division: 00 (Aetheria Branch)
+---
+
+# Aetheric Inversion Shards
+**Continuity Record:** AE-INV-09  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Experimental Stabilizer | Resonance Disruptor  
+
+---
+
+> *“A broken mirror can still reflect light—just not where you expect it.”*  
+> — Bebren, *Resonance Notes, Vol. II*  
+
+---
+
+## Description
+Small crystalline slivers that hum at dissonant frequencies, capable of disrupting planar or emotional resonance.  
+When activated, they invert local Aetheric flow for a short duration—temporarily neutralizing dimensional anomalies or illusions.  
+To untrained users, the shards cause severe vertigo and partial temporal displacement.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Strong Abjuration |
+| **CL** | 9th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 1,000 gp (per shard) |
+| **Effect** | Throw or place within 10 ft: creates a 15-ft. field for 1d4 rounds. Within this area, illusions and dimensional effects are suppressed (as *dimensional anchor* & *dispel magic*, CL 9). |
+| **Continuity Usage Classification** | **Restricted — Continuity Engineering Division Only** |
+
+---
+
+## Lore
+Aetheric Inversion Shards are remnants of the first failed Continuum containment attempt at Gate Thalassos.  
+Bebren later refined the fragments into powerful suppressors capable of halting a Null breach for several seconds—often the difference between survival and collapse.
+
+---
+
+### See Also
+- [Aetheric Polarizer](./AethericPolarizer.md)
+- [Mirror-Glass Shard](./MirrorGlassShard.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Dimensional Suppressor  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

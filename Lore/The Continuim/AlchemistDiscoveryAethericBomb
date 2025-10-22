@@ -1,0 +1,38 @@
+---
+title: Aetheric Bomb (Alchemist Discovery)
+classification: Alchemical Technique | Resonance-Based Explosive
+division: 00 (Aetheria Branch)
+status: Active Field Implementation
+---
+
+# Aetheric Bomb (Alchemist Discovery)
+
+> *“Alchemy is just physics with better storytelling.”*  
+> — Ka’en, Division 00 Field Log
+
+---
+
+## Description
+This discovery allows an alchemist to prepare bombs infused with **Aetheric energy**, converting raw elemental detonation into a balanced resonance burst.  
+These bombs ripple with force and planar harmonics rather than simple elemental chaos.
+
+---
+
+## Mechanics
+
+| Property | Detail |
+|-----------|--------|
+| **Type** | Alchemist Discovery |
+| **Prerequisite** | Aetheric Adaptability, Craft (Alchemy) 5 ranks |
+| **Benefit** | The alchemist may replace up to **1 + ½ class level** bombs per day with Aetheric Bombs at the same cost as standard bombs. |
+| **Effect** | Aetheric Bombs deal **1d6 + Int modifier** *force damage* and interact with planar or illusion effects as if affected by *dispel magic*.  When detonated near a Continuity device or Aetheric field, they gain +1 DC and +10 ft radius. |
+| **Special** | Aetheric Bombs may carry modular payloads such as stabilizers, antitoxins, or illusion-breaking reagents (e.g., *Mirror-Dust*). |
+
+---
+
+## Lore
+Aetheric bombs were the first step toward integrating alchemical warfare with Continuity harmony.  
+Ka’en’s original designs were unstable until he began syncing detonation frequency to his heartbeat.
+
+> *“Alchemy was never about explosions. It was about listening for when the world says *enough*.”*  
+> — Ka’en

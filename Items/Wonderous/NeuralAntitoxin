@@ -1,0 +1,55 @@
+---
+title: Neural Antitoxin
+type: Alchemical Item
+classification: Medical Compound | Cognitive Stabilizer
+status: Active
+source: Division 00 Medical Wing
+division: 00 (Aetheria Branch)
+---
+
+# Neural Antitoxin
+**Continuity Record:** AE-INV-10  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Medical Compound | Cognitive Stabilizer  
+
+---
+
+> *“We can’t stop fear from reaching the mind, but we can teach the mind not to listen.”*  
+> — Claire, during recovery after Asylum Protocol  
+
+---
+
+## Description
+A vial of shimmering turquoise fluid that emits a faint psionic hum.  
+Developed to counteract mental contamination from prolonged contact with *Null* entities, this serum temporarily restores clarity and shields the user’s psyche from manipulation.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Faint Abjuration |
+| **CL** | 5th |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 450 gp |
+| **Effect** | Negates *confusion*, *insanity*, *charm*, or *fear* for 10 minutes. Does not remove existing insanity effects permanently. 50% chance to restore 1d2 Wisdom damage. |
+| **Continuity Usage Classification** | **Standard Issue — Medical & Psychological Stabilization** |
+
+---
+
+## Lore
+First synthesized from diluted Aetheric flux and blood samples recovered from a fallen agent, Neural Antitoxin remains one of Division 00’s most carefully guarded formulas.  
+Side effects include mild synesthesia and auditory hallucinations of “distant song.”
+
+---
+
+### See Also
+- [Continuity Tonic](./ContinuityTonic.md)
+- [Luminal Distillate](./LuminalDistillate.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Cognitive Stabilizer  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

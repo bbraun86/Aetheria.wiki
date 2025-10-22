@@ -1,0 +1,55 @@
+---
+title: Data Crystals
+type: Wondrous Item
+classification: Archive Construct | Memory Preservation Unit
+status: Common
+source: Division 00 Archive Storage
+division: 00 (Aetheria Branch)
+---
+
+# Data Crystals
+**Continuity Record:** AE-INV-06  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Archive Construct | Memory Preservation Unit  
+
+---
+
+> *“They don’t just remember data — they remember *how* it felt to know it.”*  
+> — Archivist Themn  
+
+---
+
+## Description
+Palm-sized Kyber cores etched with micro-runes that shimmer like shifting constellations.  
+Each crystal can record psionic, emotional, or visual data — making it a primary medium for Continuity mission logs and memory backups.
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Faint Divination |
+| **CL** | 3rd |
+| **Slot** | — |
+| **Weight** | — |
+| **Price** | 500 gp |
+| **Effect** | Stores up to 100 MB of sensory or psionic data; when shattered, replays the final 30 seconds of stored experience as a holographic projection. |
+| **Continuity Usage Classification** | **Common — Standard Issue Recordkeeping Tool** |
+
+---
+
+## Lore
+Data Crystals became invaluable during the Asylum breach, when several operatives were recovered via reconstituted consciousness imprints extracted from shattered fragments.  
+Some still whisper — faint echoes of memories too strong to erase.
+
+---
+
+### See Also
+- [Memory Cylinder](./MemoryCylinder.md)
+- [Amulet of Continuity](./AmuletOfContinuity.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Memory Archive  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)

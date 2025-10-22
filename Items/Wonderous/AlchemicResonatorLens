@@ -1,0 +1,55 @@
+---
+title: Alchemic Resonator Lens
+type: Wondrous Item
+classification: Division Prototype | Aetheric Amplifier
+status: Active
+source: Bebren’s Laboratory
+division: 00 (Aetheria Branch)
+---
+
+# Alchemic Resonator Lens
+**Continuity Record:** AE-INV-07  
+**Division:** 00 (Aetheria Branch)  
+**Classification:** Division Prototype | Aetheric Amplifier  
+
+---
+
+> *“Sometimes the difference between science and magic is which end you point it from.”*  
+> — Ka’en, during field calibration  
+
+---
+
+## Description
+A precision crystal lens mounted in brass, originally used to measure Aetheric frequencies during Resonance Gate testing.  
+Ka’en modified one in the field, transforming it into a potent amplifier for Aetheric explosives and planar harmonics.  
+
+---
+
+## Mechanics
+| Property | Detail |
+|-----------|--------|
+| **Aura** | Faint Transmutation |
+| **CL** | 5th |
+| **Slot** | — |
+| **Weight** | 0.5 lb |
+| **Price** | 3,200 gp |
+| **Effect** | Once/day: doubles force damage dice of an Aetheric Bomb. Grants +1 to Craft (Alchemy) and Knowledge (Arcana) related to planar materials. |
+| **Continuity Usage Classification** | **Prototype — Restricted Engineering Use Only** |
+
+---
+
+## Lore
+Originally a Continuity calibration device, the Resonator Lens proved indispensable for Ka’en’s specialized bomb formulae.  
+It is said to hum in sympathy with its wielder’s heartbeat before ignition.
+
+---
+
+### See Also
+- [Aetheric Inversion Shards](./AethericInversionShards.md)
+- [Arcane Focus Crystal](./ArcaneFocusCrystal.md)
+
+---
+
+**Continuity Division Footer**  
+Filed under: AE-INV Series | Artifact Type: Amplifier Lens  
+Return to: [Continuity Doctrine](../../Systems/ContinuityDoctrine.md)
