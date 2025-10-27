@@ -1,0 +1,105 @@
+# Ranger Variant — Dread Commando Operative
+
+**Continuity Record:** AE-SYS-RV-DC  
+**Classification:** Class Variant | Division 00 Tactical Doctrine  
+**Author:** Ka’en of Breland (Field Prototype)  
+**Approved by:** Chief Artificer Abner — Continuity Engineering Directive Δ-47  
+
+---
+
+> *“We move before the world remembers to breathe.”*  
+> — Ka’en, briefing of the Rough Riders unit
+
+---
+
+## Overview
+
+This variant of the **Ranger** class represents elite strike operatives — soldiers trained for infiltration, shock assaults, and precision elimination.  
+Known across the Continuity as **Dread Commandos**, these rangers trade environmental familiarity for heightened awareness, explosive initiative, and surgical lethality.
+
+They are the perfect blend of stealth, tactics, and adaptability — embodying *Aetheric Adaptability* long before the doctrine was formalized.
+
+---
+
+## Class Feature Adjustments
+
+| Feature | Original | Variant |
+|----------|-----------|----------|
+| **Favored Terrain** | Choose a biome; gain bonuses to skill checks and initiative within it. | **Sudden Strike:** Gain sneak-attack-style bonus damage when catching foes flat-footed or denied Dex to AC. |
+| **Hunter’s Bond** | Choose animal companion or ally bond. | **Coordinated Entry:** Instead of the normal bond, allies within 30 ft who roll initiative gain a +2 morale bonus (improves to +4 at level 10). |
+| **Armor Proficiency** | Light, Medium | **Specialized Armor:** Always treated as proficient in *Silent* or *Light Fortification* armors crafted from materials designed for stealth operations (e.g., mithral, Continuity weave). |
+| **Skills** | As Ranger | Add **Stealth**, **Disable Device**, **Knowledge (Tactics)** as class skills. |
+| **Combat Style Feat (2nd)** | Archery or Two-Weapon | Add a third option: **Special Forces** — grants *Improved Initiative* at 2nd and *Quick Draw* at 6th. |
+| **Favored Enemy** | As normal | Retain as-is (Aberrations for Ka’en). The synergy with Sudden Strike represents his ability to exploit enemy weaknesses learned through recon. |
+
+---
+
+## Sudden Strike (Ex)
+
+At 1st level, the Dread Commando gains the ability to deal precision damage through stealth and timing.  
+This functions as the *Rogue’s sneak attack*, except it applies only when the target is denied its Dexterity bonus to AC (not when flanked).  
+
+| Ranger Level | Sudden Strike Damage |
+|---------------|----------------------|
+| 1st | +1d6 |
+| 5th | +2d6 |
+| 10th | +3d6 |
+| 15th | +4d6 |
+| 20th | +5d6 |
+
+Creatures immune to critical hits or precision damage are immune to Sudden Strike.  
+This replaces **Favored Terrain**.
+
+---
+
+## Coordinated Entry (Ex)
+
+At 4th level, when the Dread Commando and their allies roll initiative, all allies within 30 ft gain a +2 morale bonus to initiative rolls.  
+At 10th level, this bonus increases to +4.  
+
+At 14th level, the ranger can grant this bonus even if surprised, representing uncanny reaction time and tactical awareness.  
+This replaces **Hunter’s Bond**.
+
+---
+
+## Stealth Operations Doctrine
+
+Starting at 6th level, the Dread Commando may always act in the **Surprise Round**, even if normally unaware of combat beginning (he acts at –5 to initiative unless he succeeded on a Perception check).  
+If he succeeds, he may take a **move action or attack action** as normal.
+
+At 12th level, he automatically succeeds on surprise-awareness checks in natural or urban environments.
+
+---
+
+## Integration with Aetheric Adaptability
+
+Dread Commandos trained under the Continuity Division 00 protocols exhibit **Aetheric Adaptability** as a learned combat doctrine.  
+Ka’en’s force bombs and tactical alchemical improvisations are extensions of this principle — seamlessly blending martial precision with alchemical creativity.
+
+---
+
+## Example Build — Ka’en, Continuity Operative
+
+| Level | Class Feature |
+|--------|----------------|
+| 1 | Sudden Strike +1d6, Track, Wild Empathy |
+| 2 | Combat Style (Special Forces: Improved Initiative) |
+| 3 | Endurance, Favored Enemy (Aberrations +2) |
+| 4 | Coordinated Entry +2 |
+| 5 | Sudden Strike +2d6 |
+| 6 | Combat Style (Quick Draw) |
+| 7 | Woodland Stride |
+| 8 | Swift Tracker |
+| 9 | Evasion |
+| 10 | Coordinated Entry +4, Sudden Strike +3d6 |
+
+---
+
+## Roleplaying Notes
+
+Division 00 recognized the **Dread Commando variant** as an “organic Continuity hybrid class” — a perfect example of field-level **Aetheric Adaptability**.
+
+Where standard Rangers fight the environment, Dread Commandos fight *uncertainty itself* — the silence before chaos.
+
+> *“If they see you, it’s already over.”*  
+> — Ka’en, Division 00 field log 231-Zeta

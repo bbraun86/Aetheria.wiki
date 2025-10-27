@@ -1,0 +1,119 @@
+# 🜏 The Mask of Revan
+*Artifact (Force-attuned, requires attunement by a Force-sensitive creature)*
+
+> *"Power is not light or dark — it is will. Only those with purpose strong enough to face themselves may wear his face."*  
+> — Jedi Archivist’s marginalia, sealed fragment from the Bogan Collection
+
+---
+
+## Lore
+
+Long ago, when the redeemed Jedi Knight **Revan** vanished into the Unknown Regions, he left behind not just a legend but an echo — a psychic resonance so strong that even his mask could not contain it.  
+After being shattered during a confrontation between his divided selves, the mask split into two halves: the **Dark Half** and the **Light Half**.  
+Each half bears a reflection of Revan’s will and the philosophies that defined his life.
+
+Both pieces are ancient, sentient fragments of a will that refuses to die. Alone, they grant tremendous power — and terrible risk.  
+Together, they may restore the truth of Revan’s path… or unleash his spirit upon the galaxy once more.
+
+---
+
+## The Dark Half — *Mask of the Shadow Revan*
+*Artifact, requires attunement by a Force-sensitive creature with at least 1 Dark Side Point*
+
+**Appearance:** Burnt durasteel etched with Sith runes and carbon scoring. The inside feels hot to the touch, and faint whispers echo when near conflict.
+
+---
+
+### Properties
+
+| Property | Description |
+|:--|:--|
+| **Force Affinity (Dark)** | You gain a +2 bonus to Wisdom (Insight) and Charisma (Intimidation) checks. |
+| **Trial by Fire** | When you first attune to the mask, make a DC 20 Constitution saving throw. On a success, you take **4d10 fire and psychic damage** and become attuned. On a failure, you take **8d10 fire and psychic damage** and are **stunned for 1 minute** as your consciousness is seared away by Revan’s will. A creature reduced to 0 HP by this damage is turned to **ash**. |
+| **Dominant Will** | Once per long rest, when you fail a Wisdom or Charisma saving throw, you can reroll it. If you fail again, Revan’s will takes hold — the DM controls your actions for 1 minute as Revan’s consciousness dominates you. |
+| **Aura of Command** | Allies within 10 ft. gain advantage on saving throws against being **frightened**. |
+
+> *"Pain teaches. Power answers. What remains is truth."*
+
+---
+
+### Stat Block (Dark Half)
+**Wondrous Item (mask), artifact (requires attunement by a Force-sensitive creature with a Dark Side Point)**  
+- **AC Bonus:** +1  
+- **Saving Throws:** Advantage on saving throws against being charmed or frightened.  
+- **Ability Modifiers:** +2 Wisdom, +2 Charisma (while attuned)  
+- **Force Power Save DC:** +1 bonus  
+- **Curse:** While attuned, whenever you kill a creature with a Force power or melee attack, roll a DC 15 Wisdom save or gain 1 additional Dark Side Point.
+
+---
+
+## The Light Half — *Mask of the Redeemed Revan*
+*Artifact, requires attunement by a Force-sensitive creature with no Dark Side Points*
+
+**Appearance:** Polished alloy lined with golden filigree and Jedi script. A faint hum resonates during meditation.
+
+---
+
+### Properties
+
+| Property | Description |
+|:--|:--|
+| **Force Affinity (Light)** | Gain a +2 bonus to Intelligence (Lore) and Wisdom (Perception) checks. |
+| **Balance of the Force** | Your Force save DC and attack rolls with Force powers increase by +1. |
+| **Echo of Reconciliation** | When you use a Force power that heals or protects an ally, you may also remove one level of **Strain** or the **Frightened** condition from them. |
+| **Temptation of Truth** | At the end of a long rest, make a DC 18 Wisdom saving throw. On a failure, you experience visions of Revan’s philosophy and gain one temporary Dark Side Point that fades after 24 hours. |
+
+> *"Light without shadow is blindness. Truth lies between."*
+
+---
+
+### Stat Block (Light Half)
+**Wondrous Item (mask), artifact (requires attunement by a Force-sensitive creature with no Dark Side Points)**  
+- **AC Bonus:** +1  
+- **Saving Throws:** Advantage on saving throws against force effects that inflict psychic or necrotic damage.  
+- **Ability Modifiers:** +2 Intelligence, +2 Wisdom (while attuned)  
+- **Force Power Save DC:** +1 bonus  
+- **Curse:** While attuned, Revan’s memories whisper through meditation. When you roll a natural 1 on a Force power, you must succeed on a DC 15 Charisma saving throw or be **frightened** for 1 round.
+
+---
+
+## The Reunited Mask — *Mask of Revan Reborn*
+*Artifact, requires attunement by a Force-sensitive creature of any alignment*
+
+When both halves are united, the mask reforms into the legendary visage of **Revan Reborn**. The wearer must succeed on **three saving throws** — Constitution, Wisdom, and Charisma, each DC 22 — when donning it.  
+Failure on any results in **permanent possession** by Revan’s spirit.
+
+**Success** grants the following benefits:
+
+| Property | Description |
+|:--|:--|
+| **Unified Mind** | Your Intelligence, Wisdom, and Charisma scores each increase by 2 (to a maximum of 22). |
+| **Perfect Balance** | You may use both Light and Dark Side Force powers without restriction. You gain advantage on saving throws to resist Force Corruption. |
+| **Master of Duality** | When you use a Force power, you may choose to convert its damage type to **radiant** or **necrotic**. |
+| **Will of the Redeemed** | You are immune to being dominated or possessed by any creature other than Revan himself. |
+| **Revan’s Shadow** | Once per week, you can cast *Force Projection (True Form)*, manifesting an echo of Revan that fights alongside you for 1 minute (statistically identical to your own character, but wreathed in light and shadow). |
+
+> *“In the end, I am neither Jedi nor Sith. I am the will that binds them.”*  
+> — Revan Reborn
+
+---
+
+## Story Hooks
+
+- **Cult of the Mask:** Surviving Revanites use the *Dark Half* to test leadership. Only those who survive “the burning” are deemed worthy.
+- **The Bogan Collection:** The *Light Half* lies sealed in the Jedi Archives’ restricted section, labeled *“Object of Heresy — Do Not Engage.”*
+- **Trial of the Self:** Some Jedi Masters secretly seek the mask to test Padawans’ conviction, believing Revan’s balance could heal the rift between Jedi and Sith.
+- **Revan’s Whisper:** When both masks are active in the galaxy, Force-sensitives across the Outer Rim experience visions of the Mandalorian Wars and the Great Hyperspace Rift.
+
+---
+
+## DM Guidance
+
+- **Attunement Limit:** Only one creature in the galaxy may be attuned to each half at a time.  
+- **Possession Risk:** A failed save while donning either half risks the character’s autonomy — a powerful story tool for corruption arcs.  
+- **Campaign Reward:** The mask can serve as a late-tier artifact, a Force-sensitive’s ultimate trial, or the key to unlocking Revan’s lost holocron network.
+
+---
+
+*Created for Star Wars 5e by Brandon Braun & ChatGPT (GPT-5), inspired by the legacy of Revan from KOTOR and The Old Republic.*
+
