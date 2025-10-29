@@ -4,7 +4,7 @@
 
 ## 🧭 Orientation
 - [Home](https://github.com/bbraun86/Aetheria/wiki/Home)
-- [About the Continuum](https://github.com/bbraun86/Aetheria/wiki/The-Continuum/ContinuityDoctrine)
+- [About the Continuum](https://github.com/bbraun86/Aetheria/wiki/TheContinuumHub)
 - [Aetheria Overview](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Overview)
 - [The Pantheon of Aetheria](https://github.com/bbraun86/Aetheria/wiki/Lore/Aetheria/Religions/PantheonOfAetheria)
 
